@@ -8,8 +8,7 @@ Step-by-step guide to deploy and run the project with Jenkins and Oracle.
 |------|---------|-------|
 | Python | 3.12+ | `python --version` |
 | Node.js | 20+ | `node --version` |
-| Docker | Latest | `docker --version` |
-| Ollama | Latest | `ollama --version` |
+| Docker Desktop | Latest | `docker --version` |
 | Oracle Database | 19c+ | Ask DBA for connection details |
 | Jenkins | Latest | Ask DevOps for access |
 
@@ -33,7 +32,7 @@ OFFER_APP_DATABASE_NAME_MAP=../database/oracle_name_map.json
 OFFER_APP_REQUIRE_THREE_CHARACTER_TABLES=true
 OFFER_APP_JWT_SECRET_KEY=<generate: python -c "import secrets; print(secrets.token_urlsafe(48))">
 OFFER_APP_CORS_ORIGINS=["https://your-server-domain.com"]
-OFFER_APP_OLLAMA_URL=http://your-ollama-server:11434
+OFFER_APP_OLLAMA_URL=http://ollama:11434
 OFFER_APP_REDIS_URL=redis://:changeme@redis:6379/0
 ```
 
@@ -41,6 +40,7 @@ OFFER_APP_REDIS_URL=redis://:changeme@redis:6379/0
 
 ```dotenv
 REDIS_PASSWORD=<choose-a-strong-password>
+OLLAMA_PORT=11434
 ```
 
 ### Edit `frontend/.env`
@@ -71,10 +71,16 @@ The file maps logical names to three-letter Oracle identifiers:
 | incidents | INC |
 | knowledge_documents | KND |
 
-## 2. Start Redis
+## 2. Start all services (Ollama + Redis)
 
 ```bash
 docker compose -f docker\compose.yml up -d
+```
+
+Verify all services are running:
+
+```bash
+docker compose -f docker\compose.yml ps
 ```
 
 ## 3. Install Python dependencies
@@ -87,14 +93,14 @@ pip install -e ".[dev,oracle]"
 
 The `[oracle]` extra installs `oracledb` for Oracle connectivity.
 
-## 4. Install Ollama models
+## 4. Pull Ollama models
+
+Wait for Ollama to be ready (check with `docker compose logs ollama`), then pull models:
 
 ```bash
-ollama serve
-# In a second terminal:
-ollama pull qwen2.5:7b
-ollama pull qwen2.5vl:7b
-ollama pull qwen3-embedding:0.6b
+docker compose -f docker\compose.yml exec ollama ollama pull qwen2.5:7b
+docker compose -f docker\compose.yml exec ollama ollama pull qwen2.5vl:7b
+docker compose -f docker\compose.yml exec ollama ollama pull qwen3-embedding:0.6b
 ```
 
 ## 5. Initialize Oracle database
