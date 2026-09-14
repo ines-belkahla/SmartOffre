@@ -1,6 +1,6 @@
 # Generateur d'offres
 
-Application locale qui transforme une demande client en offre commerciale
+Application qui transforme une demande client en offre commerciale
 francaise. Elle accepte du texte ou un PDF, extrait les besoins, retrouve des
 offres precedentes, genere un brouillon structure, calcule les estimations et
 exporte le resultat en PDF ou Word.
