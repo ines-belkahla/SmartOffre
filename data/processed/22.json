@@ -1,0 +1,37 @@
+{
+  "document_id": "22",
+  "fichier_source": "ONP-offre exigence conformité.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "client": "Office National de la Poste Tunisienne",
+  "date": "30/07/2025",
+  "reference": null,
+  "objet": "Offre de services",
+  "systemes_concernes": [],
+  "prestations_demandees": [
+    "Contrôle et traçabilité sur la liste de personnes black listées",
+    "Développement de deux web services : Opposition sur Compte, Prise en charge des personnes black listées"
+  ],
+  "references_anterieures": [],
+  "contenu": "L'offre concerne le développement et la mise en place des exigences de conformité. Elle comprend un contrôle et une traçabilité sur la liste de personnes black listées, ainsi que le développement de deux web services : Opposition sur Compte et Prise en charge des personnes black listées.",
+  "lignes": [
+    {
+      "designation": "Contrôle et traçabilité sur la liste de personnes black listées",
+      "quantite": "70J/H",
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Développement de deux web services : Opposition sur Compte, Prise en charge des personnes black listées",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    }
+  ],
+  "montant_ht": null,
+  "montant_ttc": null,
+  "jours_homme": 120.0
+}

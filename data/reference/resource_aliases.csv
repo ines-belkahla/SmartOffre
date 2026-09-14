@@ -1,0 +1,12 @@
+historical_label,resource_code,canonical_label
+Operation,BUSINESS_OPERATION,Operation metier
+Operations,BUSINESS_OPERATION,Operation metier
+Specification Detaillee,DETAILED_SPECIFICATION,Specification detaillee
+Test MP,REGRESSION_TEST,Tests techniques et de non regression
+Package +BL,PACKAGE_DELIVERY,Packaging et preparation du bon de livraison
+Package + BL,PACKAGE_DELIVERY,Packaging et preparation du bon de livraison
+Mise ne place Test BTS+TEST et validation,TEST_DEPLOYMENT,Deploiement en test et validation
+Mise en place Test BTS+TEST et validation,TEST_DEPLOYMENT,Deploiement en test et validation
+Table OPM,PARAMETER_TABLE_CHANGE,Modification de table de parametrage
+OPM update,PARAMETER_TABLE_CHANGE,Modification de table de parametrage
+Migration,DATA_MIGRATION,Migration de donnees

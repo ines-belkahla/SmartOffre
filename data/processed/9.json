@@ -1,0 +1,49 @@
+{
+  "document_id": "9",
+  "fichier_source": "BTS-2ème Offre de service Monétique v1.0.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "client": "Banque Tunisienne de Solidarité",
+  "date": "20/09/2021",
+  "reference": null,
+  "objet": "Offre de prix",
+  "systemes_concernes": [
+    "Monétique"
+  ],
+  "prestations_demandees": [
+    "Assistance au paramétrage et à l'utilisation du système",
+    "Assistance Comptable",
+    "Assistance Aux Tests"
+  ],
+  "references_anterieures": [
+    "2469-2021 du 17/09/2021"
+  ],
+  "contenu": "L'entreprise propose des services d'assistance au paramétrage et à l'utilisation du système, d'assistance comptable, et d'assistance aux tests pour la mise en place de la monétique.",
+  "lignes": [
+    {
+      "designation": "Assistance au paramétrage et à l'utilisation du système",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 16000.0
+    },
+    {
+      "designation": "Assistance Comptable",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 12000.0
+    },
+    {
+      "designation": "Assistance Aux Tests",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 12000.0
+    }
+  ],
+  "montant_ht": 40000.0,
+  "montant_ttc": null,
+  "jours_homme": null
+}

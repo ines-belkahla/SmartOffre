@@ -1,0 +1,43 @@
+{
+  "document_id": "14",
+  "fichier_source": "BTS-Offre de service API.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "client": "Banque Tunisienne de Solidarité",
+  "date": "02/04/2024",
+  "reference": "2024/............",
+  "objet": "Offre de service : Développement et Mise en Place des Web services",
+  "systemes_concernes": [],
+  "prestations_demandees": [
+    "Spécification des besoins",
+    "Conception et développement du service",
+    "Tests et validation",
+    "Mise en place",
+    "Mise en production",
+    "Support et maintenance"
+  ],
+  "references_anterieures": [
+    "Poste Tunisienne"
+  ],
+  "contenu": "Dans le cadre de notre partenariat, nous proposons une offre pour le développement et la mise en place d'API sur mesure. Notre approche comprend : spécification des besoins (responsabilité BTS BANK), conception et développement du service (responsabilité MpSoft), tests et validation (responsabilité MpSoft + BTS BANK), mise en place (responsabilité BTS BANK), mise en production (responsabilité BTS BANK) et support et maintenance (responsabilité MpSoft).",
+  "lignes": [
+    {
+      "designation": "Tarification web service",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 12587.5
+    },
+    {
+      "designation": "Maintenance annuelle",
+      "quantite": "17,5%",
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    }
+  ],
+  "montant_ht": 12587.5,
+  "montant_ttc": null,
+  "jours_homme": null
+}

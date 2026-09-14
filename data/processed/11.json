@@ -1,0 +1,26 @@
+{
+  "document_id": "11",
+  "fichier_source": "BTS OFFRE DE SERVICE 920 2024.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "client": "Banque Tunisienne de Solidarité",
+  "date": "JUIL. 2024",
+  "reference": "2024/15, 92e/2024",
+  "objet": "Offre de service : la mise à jour et l'adaptation du système UniBank pour l'intégration de nouveaux services à l'application mobile Paiement de la BTS",
+  "systemes_concernes": [
+    "UniBank"
+  ],
+  "prestations_demandees": [
+    "Mettre à jour le module d'engagement classique et Mourabaha pour ajouter la possibilité de payer un montant de Fond de roulement client directement dans l'un de ses wallets tout en utilisant une opération distincte de celle du CAH-IN par virement",
+    "Communiquer avec la Solution Mobile Payment moyennant les WS indiqués en Annexe",
+    "Mettre à jour le module agence pour ajouter une opération permettant d'effectuer une opération de CASH-OUT en espèce sans OTP",
+    "Communiquer avec la Solution Mobile Payment moyennant les WS indiqués en Annexe"
+  ],
+  "references_anterieures": [],
+  "contenu": "Suite à votre demande, nous proposons notre offre de services pour mettre à jour et adapter le système UniBank afin d'intégrer de nouveaux services dans l'application mobile Paiement de la BTS. Les tâches incluent la mise à jour du module d'engagement classique et Mourabaha pour ajouter une fonctionnalité de paiement direct dans un wallet, ainsi que l'ajout d'une opération CASH-OUT en espèce sans OTP au module agence.",
+  "lignes": [],
+  "montant_ht": null,
+  "montant_ttc": null,
+  "jours_homme": null
+}

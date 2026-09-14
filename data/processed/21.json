@@ -1,0 +1,32 @@
+{
+  "document_id": "21",
+  "fichier_source": "ONP-Offre Declaration Ministere des finances v1.0.pdf",
+  "type": "offre",
+  "categorie": "offre_financiere",
+  "origine": "extraite",
+  "client": "Office National de la Poste Tunisienne",
+  "date": "28/02/2022",
+  "reference": null,
+  "objet": "Offre de prix",
+  "systemes_concernes": [
+    "UniPost"
+  ],
+  "prestations_demandees": [
+    "Amélioration d'intégration dans UniPost",
+    "Déclaration des comptes au format XML au Ministère des Finances"
+  ],
+  "references_anterieures": [],
+  "contenu": "La Poste Tunisienne a besoin de déposer à l'administration fiscale un fichier relatif aux numéros des comptes ouverts sur ses livres à la date du 31 Décembre 2019 et l'identité de leurs titulaires. De plus, un fichier doit être déposé dans un délai ne dépassant pas la première quinzaine de chaque trimestre civil comportant les numéros de comptes ouverts ou clôturés sur ses livres au cours du trimestre civil précédent. Chaque fichier doit obéir à une normalisation et un format précis, décrits dans le cahier des charges ci-joint.",
+  "lignes": [
+    {
+      "designation": "Charge :25J/H",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    }
+  ],
+  "montant_ht": null,
+  "montant_ttc": null,
+  "jours_homme": 45.0
+}

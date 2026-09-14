@@ -1,0 +1,65 @@
+{
+  "document_id": "7",
+  "fichier_source": "BTS-Offre de service Monétique v1.0.pdf",
+  "type": "offre",
+  "categorie": "demande_service",
+  "origine": "extraite",
+  "client": "Banque Tunisienne de Solidarité",
+  "date": null,
+  "reference": "2021/...........",
+  "objet": "Offre de service",
+  "systemes_concernes": [
+    "SMT"
+  ],
+  "prestations_demandees": [
+    "Assistance au paramétrage et à l'utilisation du système",
+    "Assistance à l'interfaçage avec SMT",
+    "Assistance Comptable",
+    "Assistance Aux Tests",
+    "Accompagnement pour le démarrage (Nombre de jours à définir)"
+  ],
+  "references_anterieures": [
+    "mail du 17/08/2021 ayant pour objet « Projet: Mise en place de la Monétique au niveau de la BTS »"
+  ],
+  "contenu": "L'offre comprend l'assistance au paramétrage et à l'utilisation du système, l'assistance à l'interfaçage avec SMT, l'assistance comptable, l'assistance aux tests, et l'accompagnement pour le démarrage (nombre de jours à définir).",
+  "lignes": [
+    {
+      "designation": "Assistance au paramétrage et à l'utilisation du système",
+      "quantite": null,
+      "prix_unitaire_ht": 3000.0,
+      "remise_pct": null,
+      "montant_ht": 16000.0
+    },
+    {
+      "designation": "Assistance à l'interfaçage avec SMT",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 0.0
+    },
+    {
+      "designation": "Assistance Comptable",
+      "quantite": null,
+      "prix_unitaire_ht": 12000.0,
+      "remise_pct": null,
+      "montant_ht": 12000.0
+    },
+    {
+      "designation": "Assistance Aux Tests",
+      "quantite": null,
+      "prix_unitaire_ht": 12000.0,
+      "remise_pct": null,
+      "montant_ht": 12000.0
+    },
+    {
+      "designation": "Accompagnement pour le démarrage (Nombre de jours à définir)",
+      "quantite": null,
+      "prix_unitaire_ht": 700.0,
+      "remise_pct": null,
+      "montant_ht": 700.0
+    }
+  ],
+  "montant_ht": 41700.0,
+  "montant_ttc": null,
+  "jours_homme": null
+}

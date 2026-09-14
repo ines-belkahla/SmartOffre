@@ -1,0 +1,34 @@
+{
+  "document_id": "1",
+  "fichier_source": "Demande_1.pdf",
+  "type": "demande",
+  "categorie": "demande_service",
+  "origine": "extraite",
+  "valide": true,
+  "raison": null,
+  "client": "Banque Tunisienne de Solidarité",
+  "date": "11 MARS 2021",
+  "reference": null,
+  "objet": "Demande d'offre de service.",
+  "paired_document_id": "4",
+  "pairing_method": "manual",
+  "systemes_concernes": [
+    "UniB@nk",
+    "Solution Internet Banking",
+    "Solution Mobile Banking"
+  ],
+  "prestations_demandees": [
+    "Mettre en place une Gateway API ou web-service permettant les échanges sécurisés entre le système Global Bancaire UniB@nk et autres applications et systèmes",
+    "Offre financière pour la mise en œuvre de ladite technologie dans le système UniB@nk",
+    "Offre technique très développée et détaillée pour la mise en œuvre de ladite technologie dans le système UniB@nk",
+    "Processus digitalisés",
+    "Solution Internet Banking",
+    "Solution Mobile Banking"
+  ],
+  "references_anterieures": [],
+  "contenu": "La Banque souhaite diversifier ses canaux de distribution et moderniser son système d'information en mettant en place une Gateway API ou web-service pour les échanges sécurisés entre le système Global Bancaire UniB@nk et d'autres applications et systèmes. La modernisation de son système d'information, la mise en place d'une Gateway API ou web-service pour les échanges sécurisés entre le système Global Bancaire UniB@nk et d'autres applications et systèmes.",
+  "lignes": [],
+  "montant_ht": null,
+  "montant_ttc": null,
+  "jours_homme": null
+}

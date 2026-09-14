@@ -1,0 +1,140 @@
+{
+  "document_id": "23",
+  "fichier_source": "ONP-Offre gpi swift.pdf",
+  "type": "offre",
+  "categorie": "offre_financiere",
+  "origine": "extraite",
+  "client": "Office National de la Poste Tunisienne",
+  "date": "11/12/2020",
+  "reference": "FOCR-004",
+  "objet": "Offre de prix",
+  "systemes_concernes": [
+    "Manager Partner Software",
+    "UNIPOST"
+  ],
+  "prestations_demandees": [
+    "Chaque utilisateur de l'application devra être identifié par une signature unique (login / mot de passe).",
+    "Générer des alertes de notifications pour les messages consommés et n'ayant pas généré automatiquement un MT199 pendant 30mn",
+    "Valider opération par opération ou en cochant plusieurs pour une validation multiple",
+    "Ajouter une operation de CASH-IN",
+    "Traiter les MT103 rejetés via le système automatiquement en spécifiant le motif conformément aux exigences SWIFT",
+    "Valider la première validation des messages au niveau de l’Unité de l’Exploitation des Opérations Financières réalisées avec l’Etranger",
+    "Le système doit prendre en charge plusieurs utilisateurs simultanés.",
+    "L’évolutivité de la solution doit répondre : Aux attentes règlementaires : Modification des rapports d’activité, Evolutions réglementaire liés à l’activité de la structure en relation avec le reporting réglementaire",
+    "Demander un virement interbancaire",
+    "Fournir un état des messages rejetés",
+    "La génération automatique des messages de rejet MT199 (RJCT/code Motif)",
+    "Aux attentes techniques : une croissance des volumétries en nombre d’utilisateurs, de données, d’axes d’analyses, de rapports, la mise en place des nouveaux besoins qui nécessite des capacités techniques non utilisées",
+    "Possibilité d'ajouter des rapports avec des fonctionnalités non utilisées au démarrage",
+    "La gestion du paramétrage des numéros des comptes des clients CCP ou CENT",
+    "Possibilité d'ajouter de nouvelles fonctions",
+    "Le service devra pouvoir gérer de façon autonome les utilisateurs déclarés dans la solution ainsi que les droits d'accès qui leur sont attribués dans les différents modules de la solution.",
+    "La gestion des droits d'accès pourra être : Nominative Pour une activité ou plusieurs Pour chaque tâche définie à effectuer.",
+    "La gestion du paramétrage de chaque type de message d’information",
+    "Type de message Catégorie 2 - Virements entre institutions financières Désignation Virement interbancaire pour compte propre MT200, Virements interbancaires multiples pour compte propre MT201, Virement interbancaire MT202, Virement interbancaire MT202.COV, Virements interbancaires multiples MT203, Message de débit direct marchés financiers MT204, Exécution d'un virement interbancaire MT205, Exécution d'un virement interbancaire MT205.COV",
+    "La génération automatique des messages de confirmation d’attente MT199",
+    "Afficher le solde de CCP 3413-00 et total des virements cochés",
+    "Aux attentes fonctionnelles : la possibilité d’ajouter de nouveaux flux à partir de sources de données existantes ou à partir de nouvelles sources de données à l’instar des messages suivants : Type de message Catégorie 1 - Virements clients et Chèques Désignation Demande de transfert MT101, Virement à plusieurs clients MT102, Virement à plusieurs clients MT102.STP, Recouvrement direct MT104",
+    "Visualiser les messages un par un dans un état global",
+    "Générer des nouveaux messages d’information",
+    "La génération automatique des messages d’information SWIFT de nature MT9XX",
+    "Fournir l'état des messages validés et des virements encours",
+    "Fournir des rapports de gestion pour tous les MTxxx (tableau de bord de supervision, édition des rapports statistiques, rapprochement et gestion des messages de confirmation générés (MT199) et les messages consommés par le système pour exécution)",
+    "Permettre de rejeter un message en spécifiant les motifs de rejet",
+    "Exécuter un virement interbancaire",
+    "La génération automatique des messages de confirmation de crédit MT199 (ACCC)",
+    "Mettre en place un module sur UNIPOST pour prendre en charge le traitement des Nouveaux ordres de transferts internationaux SWIFT et de garantir la génération automatique des confirmations universelles (MT199) et autres types de messages SWIFT (MT9xx)",
+    "Générer un fichier balance achat/vente conformément au dessin d’enregistrement exigé par la BCT à la fin de journée",
+    "La solution proposée devra permettre : Une consultation et une édition sélective des informations, Une modification et une édition sélective des informations",
+    "Avis de réception",
+    "Migrer le code source vers Oracle",
+    "La génération automatique des confirmations universelles MT199"
+  ],
+  "references_anterieures": [
+    "CUST-001",
+    "MS03-002"
+  ],
+  "contenu": "Objectif : Mettre en place un module sur UNIPOST pour prendre en charge le traitement des ordres de transferts internationaux SWIFT et de garantir la génération automatique des confirmations universelles (MT199) et autres types de messages SWIFT (MT9xx). Description de la solution à mettre en place : I. Consommation et prise en charge des messages SWIFT de paiement MT103 1. La solution doit consommer les MT103 SWIFT des virements reçus vers les comptes CCP en DEVISES ou en DINARS ou compte d’épargne postale ou comptes CCB. 2. La solution doit garantir la consommation des messages SWIFT par interfaçage automatique et par injection manuel. 3. Le système doit présenter les ordres de transferts SWIFT par catégorie : a. Catégorie devise-dinar : Les MT103 des virements reçus en devises faveur compte CCP TND (Devise ordonné autre que TND, nature de compte CCP, DEVISE de compte TND.) b. Catégorie devises-devises : Les MT103 des virements reçus en devises faveur compte CCP (Devise ordonné autre que TND, nature de compte CCP en DEVISE (virement devises-devises). Cette catégorie doit être divisée en 2 états distincts : Etat1 : les virements dont la devise ordonnée est identique à la devise de compte. Etat2 : Les virements dont la devise ordonnée est différente de la devise de compte. c. Catégorie Dinars : Les MT103 des virements reçus en TND faveur des comptes en TND(devise ordonnée TND, devise de compte TND.) Cette catégorie doit être divisée en 2 états distincts : Etat1 domicilié : les virements ordonnés vers des CCP. Etat2 intermédiaire : Les virements ordonnés vers CCB. d. Messages rejetés : Les MT103 rejetés via le système automatiquement en spécifiant le motif conformément aux exigences SWIFT : Refuser le code Nom Définition de motif AC01 Numéro de compte Le numéro de compte est invalide ou manquant. incorrect AC04 Numéro de compte Le numéro de compte spécifié a été fermé dans les livres de la banque de compte. fermé AC06 Compte bloqué Le compte spécifié est bloqué, Le système doit refuser les codes de motif tels que Numéro de compte invalide ou manquant, Numéro de compte spécifié fermé dans les livres de la banque, Compte bloqué, Identification du client final non cohérente avec le numéro de compte associé, Code d'identification de la banque incorrect et Identificateur de code d'acheminement non valide pour la compensation locale. Il doit également gérer des messages rejetés en fournissant des rapports de gestion pour tous les MTxxx, valider la première validation des messages au niveau de l’Unité de l’Exploitation des Opérations Financières réalisées avec l’Etranger et générer un fichier balance achat/vente conformément aux exigences de la BCT. La solution doit fournir un état des messages rejetés, générer un fichier balance achat/vente conformément au dessin d’enregistrement exigé par la BCT à la fin de journée et générer des alertes de notifications pour les messages consommés et n'ayant pas généré automatiquement un MT199 pendant 30mn. La solution doit permettre la visualisation des messages d'une catégorie spécifique (devise-dinar, devises-devises ou dinars) dans un état global. Elle doit offrir la possibilité de valider les opérations une par une ou en blocs et afficher le solde du compte courant de paiement (CCP) 3413-00 ainsi que le total des virements cochés. De plus, elle doit fournir un état des messages validés et des virements encours pour chaque catégorie. En outre, la solution doit permettre de rejeter les messages en spécifiant les motifs de rejet. La solution doit fournir un état des messages validés, rejetés pour cette catégorie à tout moment. Elle doit permettre la visualisation de la catégorie (etat2 Intermédiaire) et l’acheminement automatique de ces messages vers UNIPOST opération virement télé-compensation. La solution doit également gérer la génération automatique des confirmations universelles MT199, des messages de rejet MT199, des messages de confirmation de crédit MT199, et des messages de confirmation d’attente MT199 pour différents états. De plus, elle doit permettre la génération automatique des messages d’information SWIFT de nature MT9XX avec paramétrage des numéros des comptes des clients CCP ou CENT, types de message d’information et taxes applicables. Le document décrit divers types de messages MT202, MT203, MT204, MT205, MT920, MT935, MT941, MT970, MT971, MT972, MT973, MT985 StatusEnquiry, MT986 Status Report, MT990 Advice of Charges, Interest and Other Adjustments, MT991 Request for Payment of Charges, Interest and Other Expenses, MT992 Request for Cancellation, MT995 Queries, MT996 Answers, MT998 Proprietary Message et MT999 Free Format Message. Ces messages sont utilisés pour diverses opérations financières comme les virements interbancaires, l'exécution de virements, la demande de virements, l'avis de réception, etc. Le document souligne également la possibilité d'ajouter de nouvelles fonctions et des rapports avec des fonctionnalités non utilisées au démarrage. Le client souhaite migrer son code source vers un système Oracle et ajouter une opération de CASH-IN.",
+  "lignes": [
+    {
+      "designation": "Mise en place du module UNIPOST pour SWIFT",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Fichier balance achat/vente",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Solde CCP 3413-00",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Total des virements cochés",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Génération automatique des confirmations universelles MT199",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Génération automatique des messages de rejet MT199 (RJCT/code Motif)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Génération automatique des messages de confirmation de crédit MT199 (ACCC)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Génération automatique des messages de confirmation d’attente MT199",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Génération automatique des messages d’information SWIFT de nature MT9XX",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Migrer le code source vers Oracle",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Ajouter une operation de CASH-IN",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    }
+  ],
+  "montant_ht": null,
+  "montant_ttc": null,
+  "jours_homme": null
+}

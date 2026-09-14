@@ -1,0 +1,113 @@
+{
+  "_notice": "ILLUSTRATIVE ONLY. These names are not company-approved abbreviations; replace every physical name with DBA-provided values.",
+  "require_three_character_tables": true,
+  "tables": {
+    "users": {
+      "name": "USR",
+      "columns": {
+        "id": "ID", "email": "EMAIL", "full_name": "FULL_NAME", "password_hash": "PASSWORD_HASH",
+        "role": "ROLE", "is_active": "IS_ACTIVE", "created_at": "CREATED_AT", "updated_at": "UPDATED_AT"
+      }
+    },
+    "demands": {
+      "name": "DMD",
+      "columns": {
+        "id": "ID", "engineer_id": "ENGINEER_ID", "source_text": "SOURCE_TEXT",
+        "source_file_name": "SOURCE_FILE_NAME", "source_file_path": "SOURCE_FILE_PATH",
+        "extracted_data": "EXTRACTED_DATA", "created_at": "CREATED_AT", "updated_at": "UPDATED_AT"
+      }
+    },
+    "offers": {
+      "name": "OFR",
+      "columns": {
+        "id": "ID", "demand_id": "DEMAND_ID", "engineer_id": "ENGINEER_ID", "status": "STATUS", "offer_type": "OFFER_TYPE",
+        "title": "TITLE", "current_content": "CURRENT_CONTENT", "current_structure": "CURRENT_STRUCTURE",
+        "current_quality": "CURRENT_QUALITY", "confidence": "CONFIDENCE", "submitted_at": "SUBMITTED_AT",
+        "decided_at": "DECIDED_AT", "archived_at": "ARCHIVED_AT", "created_at": "CREATED_AT",
+        "updated_at": "UPDATED_AT"
+      }
+    },
+    "offer_revisions": {
+      "name": "ORV",
+      "columns": {
+        "id": "ID", "offer_id": "OFFER_ID", "revision_number": "REVISION_NUMBER", "author_id": "AUTHOR_ID",
+        "origin": "ORIGIN", "content": "CONTENT", "structure": "STRUCTURE", "quality": "QUALITY",
+        "modification_percent": "MODIFICATION_PERCENT", "created_at": "CREATED_AT"
+      }
+    },
+    "offer_documents": {
+      "name": "ODC",
+      "columns": {
+        "id": "ID", "offer_id": "OFFER_ID", "parent_id": "PARENT_ID", "created_by_id": "CREATED_BY_ID",
+        "version_number": "VERSION_NUMBER", "source": "SOURCE_KIND", "offer_type": "OFFER_TYPE", "original_name": "ORIGINAL_NAME",
+        "docx_storage_key": "DOCX_STORAGE_KEY", "docx_sha256": "DOCX_SHA256", "docx_size_bytes": "DOCX_SIZE_BYTES",
+        "pdf_storage_key": "PDF_STORAGE_KEY", "pdf_sha256": "PDF_SHA256", "pdf_size_bytes": "PDF_SIZE_BYTES",
+        "scan_status": "SCAN_STATUS", "conversion_status": "CONVERSION_STATUS", "processing_error": "PROCESSING_ERROR",
+        "extracted_text": "EXTRACTED_TEXT", "candidate_structure": "CANDIDATE_STRUCTURE",
+        "confirmed_structure": "CONFIRMED_STRUCTURE", "confirmed_at": "CONFIRMED_AT", "submitted_at": "SUBMITTED_AT",
+        "approved_at": "APPROVED_AT", "reviewed_docx_storage_key": "REVIEWED_DOCX_STORAGE_KEY",
+        "reviewed_docx_sha256": "REVIEWED_DOCX_SHA256", "reviewed_docx_size_bytes": "REVIEWED_DOCX_SIZE_BYTES",
+        "created_at": "CREATED_AT"
+      }
+    },
+    "reviews": {
+      "name": "RVW",
+      "columns": {
+        "id": "ID", "offer_id": "OFFER_ID", "document_id": "DOCUMENT_ID", "director_id": "DIRECTOR_ID", "decision": "DECISION",
+        "comment": "REVIEW_COMMENT", "created_at": "CREATED_AT"
+      }
+    },
+    "review_annotations": {
+      "name": "RAN",
+      "columns": {
+        "id": "ID", "document_id": "DOCUMENT_ID", "director_id": "DIRECTOR_ID",
+        "selected_text": "SELECTED_TEXT", "comment": "REVIEW_COMMENT", "created_at": "CREATED_AT"
+      }
+    },
+    "generation_runs": {
+      "name": "GRN",
+      "columns": {
+        "id": "ID", "demand_id": "DEMAND_ID", "offer_id": "OFFER_ID", "status": "STATUS",
+        "text_model": "TEXT_MODEL", "vision_model": "VISION_MODEL", "embedding_model": "EMBEDDING_MODEL",
+        "prompt_version": "PROMPT_VERSION", "duration_ms": "DURATION_MS", "extraction_quality": "EXTRACTION_QUALITY",
+        "result_summary": "RESULT_SUMMARY", "error_message": "ERROR_MESSAGE", "started_at": "STARTED_AT",
+        "finished_at": "FINISHED_AT"
+      }
+    },
+    "incidents": {
+      "name": "INC",
+      "columns": {
+        "id": "ID", "offer_id": "OFFER_ID", "generation_run_id": "GENERATION_RUN_ID",
+        "reported_by_id": "REPORTED_BY_ID", "assigned_admin_id": "ASSIGNED_ADMIN_ID",
+        "description": "DESCRIPTION", "status": "STATUS", "admin_notes": "ADMIN_NOTES",
+        "resolved_at": "RESOLVED_AT", "created_at": "CREATED_AT", "updated_at": "UPDATED_AT"
+      }
+    },
+    "attachments": {
+      "name": "ATT",
+      "columns": {
+        "id": "ID", "demand_id": "DEMAND_ID", "offer_id": "OFFER_ID", "original_name": "ORIGINAL_NAME",
+        "storage_path": "STORAGE_PATH", "content_type": "CONTENT_TYPE", "size_bytes": "SIZE_BYTES",
+        "created_at": "CREATED_AT"
+      }
+    },
+    "audit_events": {
+      "name": "AUD",
+      "columns": {
+        "id": "ID", "actor_id": "ACTOR_ID", "offer_id": "OFFER_ID", "event_type": "EVENT_TYPE",
+        "details": "DETAILS", "created_at": "CREATED_AT"
+      }
+    },
+    "knowledge_documents": {
+      "name": "KND",
+      "columns": {
+        "id": "ID", "legacy_document_id": "LEGACY_DOCUMENT_ID", "document_type": "DOCUMENT_TYPE",
+        "source_file_name": "SOURCE_FILE_NAME", "client": "CLIENT", "category": "CATEGORY",
+        "payload": "PAYLOAD", "review_status": "REVIEW_STATUS", "reviewed_payload": "REVIEWED_PAYLOAD",
+        "feedback_note": "FEEDBACK_NOTE", "reviewed_by_id": "REVIEWED_BY_ID",
+        "reviewed_at": "REVIEWED_AT", "source_sha256": "SOURCE_SHA256",
+        "extraction_version": "EXTRACTION_VERSION", "imported_at": "IMPORTED_AT"
+      }
+    }
+  }
+}

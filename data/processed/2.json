@@ -1,0 +1,31 @@
+{
+  "document_id": "2",
+  "fichier_source": "Demande_2.pdf",
+  "type": "demande",
+  "categorie": "demande_service",
+  "origine": "extraite",
+  "valide": true,
+  "raison": null,
+  "client": "BANQUE TUNISIENNE DE SOLIDARITÉ",
+  "date": "28 FEV. 2024",
+  "reference": "61F_2024",
+  "objet": "Demande d'une offre commerciale.",
+  "systemes_concernes": [
+    "UniB@nk",
+    "Mobile Payment"
+  ],
+  "prestations_demandees": [
+    "Mise à jour et adaptation du système UniB@nk",
+    "Intégration de nouveaux services à l'application Mobile Payment",
+    "Les délais de réalisation des adaptations"
+  ],
+  "references_anterieures": [
+    "Contrat de maintenance du système global bancaire UniB@nk entre la Banque et Manager Partner Software, signé et enregistré en date du 30 décembre 2014 Recette des Finances Le Lac de Tunis quittance N°110013, enregistrement N°11680.",
+    "Avenant enregistré en date du 28 novembre 2016, relatif au contrat de maintenance du système global bancaire UniB@nk entre la Banque et Manager Partner Software, signé et enregistré en date du 30 décembre 2014 Recette des Finances Le Lac de Tunis, quittance N°110013, enregistrement N°11680."
+  ],
+  "contenu": "La Banque sollicite une offre commerciale pour la mise à jour et l'adaptation du système UniB@nk afin d'intégrer de nouveaux services à l'application Mobile Payment. Les termes de référence sont fournis dans le document joint. administration générale, destinataire spécifique, détails sur les équipes compétentes disponibles pour plus d'informations.",
+  "lignes": [],
+  "montant_ht": null,
+  "montant_ttc": null,
+  "jours_homme": null
+}

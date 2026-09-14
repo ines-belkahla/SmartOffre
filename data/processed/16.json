@@ -1,0 +1,71 @@
+{
+  "document_id": "16",
+  "fichier_source": "offre Centrale des Bilans v0.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "client": "La BFPME",
+  "date": "08/04/2026",
+  "reference": null,
+  "objet": "Développement et mise en place du système pour la centrale de bilans financiers",
+  "systemes_concernes": [
+    "nouveau système d'information"
+  ],
+  "prestations_demandees": [
+    "Intégration et utilisation du Répertoire Client (CRUD, RNE unique)",
+    "États financiers (Actif, Passif, CP, Résultat, Trésorerie)",
+    "Moteur de calcul (ratios, agrégats)",
+    "Benchmark & recherche multicritère",
+    "Statistiques globales",
+    "Glossaire des ratios"
+  ],
+  "references_anterieures": [],
+  "contenu": "Dans le cadre du programme de modernisation du système d'information, La BFPME souhaite lancer une consultation relative à la mise en place d'un module central de gestion et d'exploitation des bilans financiers. Le module attendu devra s'interfacer avec le SI existant pour récupérer et afficher les données financières et bilancielles, permettre la centralisation, la consultation et l'analyse des bilans, offrir des fonctionnalités de reporting et d'édition d'états, garantir la sécurité, la traçabilité et la gestion des habilitations.",
+  "lignes": [
+    {
+      "designation": "Intégration et utilisation du Répertoire Client (CRUD, RNE unique)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "États financiers (Actif, Passif, CP, Résultat, Trésorerie)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Moteur de calcul (ratios, agrégats)",
+      "quantite": null,
+      "prix_unitaire_ht": 60000000.0,
+      "remise_pct": null,
+      "montant_ht": 60000000.0
+    },
+    {
+      "designation": "Benchmark & recherche multicritère",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Statistiques globales",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Glossaire des ratios",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    }
+  ],
+  "montant_ht": 60000000.0,
+  "montant_ttc": 71400000.0,
+  "jours_homme": 120.0
+}

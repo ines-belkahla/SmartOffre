@@ -1,0 +1,68 @@
+{
+  "document_id": "24",
+  "fichier_source": "ONP-Offre I-Trade.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "client": "Office National de la Poste Tunisienne",
+  "date": "19/06/2025",
+  "reference": null,
+  "objet": "Offre de services",
+  "systemes_concernes": [
+    "I-Trade"
+  ],
+  "prestations_demandees": [
+    "Intégrer l'API pour l'échange des fichiers CRE",
+    "Automatiser les échanges de données pour garantir la fiabilité et la traçabilité des opérations",
+    "Assurer la gestion des transferts (blocage, déblocage)",
+    "Annuler un virement reçu (après exécution)",
+    "Echanger les données nécessaires pour débiter/crediter les comptes clients",
+    "Exécuter un virement reçu",
+    "Développement de trois web services",
+    "Bloquer un virement reçu",
+    "Développement et mise en place d'interface avec la plateforme I-Trade",
+    "Prise en compte et adaptation pour les comptes d'épargne"
+  ],
+  "references_anterieures": [],
+  "contenu": "L'offre concerne le développement et la mise en place d'une interface avec la plateforme I-Trade. Les objectifs sont d'assurer la gestion des transferts (blocage, déblocage) et l'automatisation des échanges de données pour garantir la fiabilité et la traçabilité des opérations. La prestation comprend l'exécution, le blocage et l'annulation d'un virement reçu. Pour chaque opération, des débits et crédits sont effectués sur différents comptes selon les conditions spécifiées. De plus, la prise en compte et l'adaptation pour les comptes d'épargne est demandée ainsi que le développement de trois web services avec leurs objectifs respectifs. Données requises : référence du blocage, montant, compte, devise. Objectif de l'API Intégration CRE : échange des fichiers CRE pour exécuter les opérations sur les comptes clients. Données échangées : comptes à débiter/créditer, devises, montants, dates.",
+  "lignes": [
+    {
+      "designation": "Exécution virement emis",
+      "quantite": "85J/H",
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Annulation virement emis (Après exécution)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Réclamation Frais",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Exécution virement reçu",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Charge",
+      "quantite": "25J/H",
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    }
+  ],
+  "montant_ht": null,
+  "montant_ttc": null,
+  "jours_homme": 25.0
+}

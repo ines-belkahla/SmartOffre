@@ -1,0 +1,57 @@
+{
+  "document_id": "25",
+  "fichier_source": "ONP-Offre MyPoste.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "client": "Office National de la Poste Tunisienne",
+  "date": "06/05/2024",
+  "reference": null,
+  "objet": "Offre Maintenance évolutive MyPoste",
+  "systemes_concernes": [
+    "MyPoste"
+  ],
+  "prestations_demandees": [
+    "Inscription au service : Ajouter le support des numéros de téléphone internationaux de quelques pays (FR, IT,...)",
+    "Ajout des bénéficiaires : Ajouter la possibilité de saisie d'un numéro de carte edinar sur 16 chiffres et calculer son RIB comme suit",
+    "Saisie du virement : Afficher les comptes Epargne du client dans la liste des comptes à débiter du formulaire de saisie du virement, maintenant seuls les comptes CCP sont affichés",
+    "Bannière publicitaire : Ajouter un slider d'images publicitaires personnalisable et ce au niveau de la page de la rubrique « Mes Comptes »",
+    "Ajout d'une rubrique de tracking rapide poste : Ajouter la possibilité à un utilisateur de myposte de saisir son numéro de rapide poste et d'invoquer une api externe déjà existante pour récupérer la liste des événements sur son envoi",
+    "Contrôle des tailles des images uploadées : Personnalisation du message d'erreur relatif au dépassement de la taille des images uploadedes autorisées, le message doit mentionner que la taille de l'image est non acceptable"
+  ],
+  "references_anterieures": [],
+  "contenu": null,
+  "lignes": [
+    {
+      "designation": "Inscription au service : Ajouter le support des numéros de téléphone internationaux de quelques pays (FR, IT,...)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 26.0
+    },
+    {
+      "designation": "Ajout des bénéficiaires : Ajouter la possibilité de saisie d'un numéro de carte edinar sur 16 chiffres et calculer son RIB comme suit",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 18.0
+    },
+    {
+      "designation": "Saisie du virement : Afficher les comptes Epargne du client dans la liste des comptes à débiter du formulaire de saisie du virement, maintenant seuls les comptes CCP sont affichés",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 20.0
+    },
+    {
+      "designation": "Bannière publicitaire : Ajouter un slider d'images publicitaires personnalisable et ce au niveau de la page de la rubrique « Mes Comptes »",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 64.0
+    }
+  ],
+  "montant_ht": 128.0,
+  "montant_ttc": null,
+  "jours_homme": null
+}

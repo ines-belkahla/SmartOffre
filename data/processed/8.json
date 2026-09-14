@@ -1,0 +1,31 @@
+{
+  "document_id": "8",
+  "fichier_source": "OFFRE SWIFT signé.pdf",
+  "type": "offre",
+  "categorie": "offre_financiere",
+  "origine": "extraite",
+  "client": "Office National de la Poste Tunisienne",
+  "date": "11/12/2020",
+  "reference": null,
+  "objet": "Offre de prix",
+  "systemes_concernes": [
+    "UNIPOST"
+  ],
+  "prestations_demandees": [
+    "Mettre en place un module sur UNIPOST pour prendre en charge le traitement des ordres de transferts internationaux SWIFT et de garantir la génération automatique des confirmations universelles (MT199) et autres types de messages SWIFT (MT9xx)"
+  ],
+  "references_anterieures": [],
+  "contenu": "Le Gérant Khaled TRIKI propose l'installation d'un module sur UNIPOST pour le traitement des ordres de transferts internationaux SWIFT, avec la génération automatique des confirmations universelles (MT199) et autres types de messages SWIFT (MT9xx).",
+  "lignes": [
+    {
+      "designation": "Mettre en place un module sur UNIPOST pour prendre en charge le traitement des ordres de transferts internationaux SWIFT et de garantir la génération automatique des confirmations universelles (MT199) et autres types de messages SWIFT (MT9xx)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    }
+  ],
+  "montant_ht": null,
+  "montant_ttc": null,
+  "jours_homme": 192.0
+}

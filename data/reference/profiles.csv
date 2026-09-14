@@ -1,0 +1,11 @@
+code,name,description,applicable_resource_categories,default_for_commercial,active
+DEV,Developpeur,Realisation et adaptation applicative,Operations;Etats;Upload;Download,true,true
+METIER,Ingenieur metier,Analyse fonctionnelle et validation des regles metier,Operations;Formation,false,true
+DBE,Database engineer,Conception et modification des objets de base de donnees,Objets DB;Appel Proc. Stockee;Autres,false,true
+INFRA,Ingenieur infrastructure,Environnements et infrastructure technique,Infrastructure;Deploiement,false,true
+INTEGRATION,Ingenieur integration API,Interfaces et echanges entre systemes,Integration;Gateway API,false,true
+SECURITY,Ingenieur securite,Securisation des echanges et controles,Securisation API,false,true
+QA,Ingenieur tests QA,Tests techniques et de non regression,Tests,false,true
+DEVOPS,Ingenieur DevOps Deploiement,Packaging deploiement et mise en production,Deploiement;Package,false,true
+ARCH,Architecte solution,Architecture et conception des nouvelles solutions,Architecture;Integration,false,true
+PM,Chef de projet,Coordination suivi et pilotage,Projet,false,true

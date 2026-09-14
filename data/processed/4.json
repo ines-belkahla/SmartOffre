@@ -1,0 +1,237 @@
+{
+  "document_id": "4",
+  "fichier_source": "Offre_1.pdf",
+  "type": "offre",
+  "categorie": "offre_technique_et_financiere",
+  "origine": "extraite",
+  "valide": null,
+  "raison": null,
+  "client": "Banque Tunisienne de Solidarité",
+  "date": "23/03/2021",
+  "reference": "MpSoft/API/03/2021",
+  "objet": "Offre Acquisition et Mise en place d’une API GATEWAY",
+  "paired_document_id": "1",
+  "pairing_method": "manual",
+  "systemes_concernes": [
+    "API Gateway"
+  ],
+  "prestations_demandees": [
+    "Simplifier le développement des applications en fournissant un environnement d'exécution pour les API",
+    "Détecteur d'attaque par rejeu",
+    "Basée sur la spécification JAX-RS et le framework Jersey",
+    "Enrichissement",
+    "Piste d'audit",
+    "Audit et traçabilité des flux entrants/sortants",
+    "Politique de sécurité pour les mots de passe",
+    "Permettre aux informations sensibles, telles que les noms de clients, d'être chiffrées ou supprimées du trafic des messages",
+    "Installer l'API Gateway sur un serveur WebLogic 12c",
+    "Bloquage automatique du login après plusieurs tentatives non réussies",
+    "Transformation bidirectionnelle entre REST et SOAP",
+    "Mise en cache",
+    "Authentification des interlocuteurs par login et mot de passe",
+    "Rendu statique de plusieurs données et documents pour les applications FrontEnd",
+    "Mapping et invocation : résolution de dépendances",
+    "Offrir une architecture de solution hautement flexible et évolutive",
+    "Traitement du déchargement",
+    "Exécuter les politiques de sécurité sans état",
+    "Déconnecter automatiquement l'abonnée après un temps n d'inactivité (n est paramétrable pour la plateforme)",
+    "Routeur et aiguillage",
+    "Archiver les transactions de service dans base de données pour un audit ultérieur",
+    "Gestion de session et de timeout",
+    "Déconnexion automatique après inactivité paramétrable",
+    "Intégrer l'API Gateway dans la DMZ entre le public et l'intranet privé",
+    "Non-répudiation de l'origine via clé privée",
+    "Mise en cache des données pour améliorer les performances du système",
+    "Migrer l'interface client de la mise en œuvre back-end vers une API Gateway",
+    "Dissocier l'interface client de la mise en œuvre back-end",
+    "Suivi de la performance des services consommés",
+    "Stockage crypté des mots de passe dans un annuaire LDAP",
+    "Gérer une session utilisateur ainsi que le time out",
+    "Transformer les nombreuses demandes d'un client en une seule pour réduire le nombre d’allers-retours entre l’application FrontEnd et le Backend",
+    "Agrégation des services via l'API Gateway",
+    "Décharger la lourde charge de XML des serveurs d'applications et sur le réseau",
+    "Acquisition et mise en place d'une API Gateway",
+    "Intégration avec LDAP, Microsoft Active Directory, Oracle Access Manager",
+    "Développer une plate-forme pour la gestion, la livraison et la sécurisation des API",
+    "Utiliser une base de données Oracle 11g ou Oracle 12c",
+    "Paramétrage de la relation entre l’API et le service BackEnd (Mapping)",
+    "Obtenir la disponibilité et l'évolutivité horizontale en déployant plusieurs passerelles API sur plusieurs nœuds",
+    "Tracabilité des changements de mot de passe",
+    "Disponibilité, équilibrage de charge et évolutivité",
+    "Mettre en place la relation avec les services BackEnd",
+    "Aggrégation de services",
+    "Enrichissement automatique des documents XML et JSON à partir de sources telles que des bases de données",
+    "Gérer des données de session ou des compteurs via une base de données propre (SQL ou NoSQL)",
+    "Rendu statique",
+    "Habilitation des applications clientes avec le Code Canal, Mot de passe du canal et Clé API",
+    "Transformation bidirectionnelle",
+    "Évolutivité"
+  ],
+  "references_anterieures": [
+    "Version 1.0 du document, 23/03/2021",
+    "MpSoft-BTS/03/2021",
+    "Version 0.1 du document, 09/03/2021",
+    "MpSoft-BTS/03/2021 23/03/2021 Page : 14",
+    "Version 0.2 du document, 18/03/2021"
+  ],
+  "contenu": "L'offre technique et financière pour l'acquisition et la mise en place d'une API Gateway est présentée dans ce document. Elle comprend une approbation signée par le Directeur Technique le 23/03/2021, des révisions du document, et détaille les fonctionnalités de l'API Gateway, notamment sa sécurité (cryptage, gestion d'identité, habilitation, audit), la gestion de session et de timeout, ainsi que le routage et l'aiguillage. La partie technique décrit diverses prestations liées à l'API Gateway. Ces prestations incluent la gestion des sessions et des timeouts, le suivi auditif, le routage et aiguillage, l'aggrégation de services, la mise en cache, le rendu statique, la transformation bidirectionnelle, l'enrichissement, le mapping et invocation pour résoudre les dépendances, le suivi de performance des services consommés, le traitement du déchargement, la disponibilité, l'équilibrage de charge et l'évolutivité. La partie technique ne contient pas de prix ou de montants. Dans le cadre des applications digitales utilisant une architecture basée sur les WebServices, l'API Gateway est nécessaire pour intégrer rapidement et efficacement tout nouvel objet connecté (IoT). Elle permet d'agréger différents WebServices, réaliser la transformation de protocoles ou de données, et distribuer ces données sur différents WebServices. Sans API Gateway, les applications doivent connaître précisément tous les services pour pouvoir les appeler, ce qui augmente potentiellement la latence réseau en obligeant la multiplication des aller-retours entre l'application cliente et le backend. L'utilisation de l'API Gateway permet de simplifier les évolutions d'architecture ou d'application puisqu'elle fait abstraction de l'implémentation réelle des WebServices, standardise le message de retour tout en permettant d'appeler différents types de webservices, SOAP, REST et d'autres outils ou protocoles non ouverts sur le web. L'API Gateway gère également la sécurité des données, réduisant ainsi le risque d'attaque. L’API Gateway est une infrastructure technique qui fournit l'environnement d’exécution pour les API. Elle permet de standardiser le message de retour tout en appelant différents types de web services, SOAP et REST. L'API Gateway agit comme une passerelle pour agrégation des requêtes, réduisant la charge réseau et les appels multiples. Elle fournit également des fonctionnalités de sécurité telles que l'authentification, l'autorisation, le cryptage et la gestion d'identité. L'offre concerne la mise en place d'une API Gateway sécurisée. L'intégration est fournie avec LDAP, Microsoft Active Directory et Oracle Access Manager pour l'authentification et l'autorisation du trafic des messages. Les mots de passe seront stockés cryptés dans un annuaire LDAP et ne figurent pas en clair dans aucune interface du Back Office. L'API Gateway permet d'activer une politique de sécurité lors de la création ou du changement de mot de passe, ainsi que de tracer les changements par l'abonné et l'exploitant. Il permet également de bloquer automatiquement le login après un certain nombre de tentatives non réussies et de déconnecter l'utilisateur après une inactivité paramétrable. Pour utiliser les webServices BackEnd, les applications clientes doivent avoir des informations telles que le Code Canal, le Mot de passe du canal et la Clé API. L'audit et la traçabilité sont assurés par la plateforme pour tous les flux entrants/sortants, ainsi que pour les changements de mot de passe et les actions des exploitants. La non-répudiation est garantie via l'utilisation d'une clé privée et le détecteur d'attaque par rejeu. Cette technologie permet de prouver l'identité d'une personne par la possession de sa propre clé privée. L'API Gateway détecte les flux rejoués et les anciennes transmissions grâce à deux mécanismes : hachage et horodatage. Il permet également la médiation d'identité entre différents schémas, authentifie les clients externes par nom d'utilisateur et mot de passe, émet des jetons pour la propagation d'identité vers les serveurs d'applications. L'API Gateway achemine les données en fonction de l'identité, du contenu et du type de l'expéditeur, masquant ainsi les adresses physiques des services métiers. Il gère une session utilisateur, le time out, la piste d'audit, le routage et aiguillage, et l'agrégation de services. L'API Gateway est un système qui prend en charge la migration d'une interface client vers une mise en œuvre back-end, l'agrégation des services, la mise en cache pour améliorer les performances du système, le rendu statique de données et documents, la transformation bidirectionnelle entre REST et SOAP, l'enrichissement automatique des documents XML et JSON, ainsi que le mapping et l'invocation des dépendances. Ces prestations sont nécessaires pour optimiser l'interaction entre l'interface client et le back-end. L'API Gateway permet de paramétrer la relation entre l’API et le service BackEnd, appelée Mapping. Il permet un degré de liberté supplémentaire en indiquant le type du service, le nom du service (Url) et les paramètres du service ainsi que leurs types. L'API Gateway suit la performance des services BackEnd et identifie les services moins performants pour tuning. Il décharge la lourde charge de XML des serveurs d'applications et sur le réseau, libérant des ressources sur les serveurs d'applications. La disponibilité et l'évolutivité horizontale sont obtenues en déployant plusieurs passerelles API sur plusieurs nœuds avec Load Balancer. L'exécution des politiques de sécurité est sans état et l'itinéraire emprunté par un message n'a aucune incidence sur son traitement. Pour gérer des données de session ou des compteurs, l’API Gateway s'appuie sur une base de données propre (SQL ou NoSQL). L'API Gateway est conçu pour offrir une architecture de solution hautement flexible et évolutive. L'API Gateway sera installé sur un serveur d’application WebLogic 12c et une base de données Oracle 11g ou Oracle 12c. L'API est basée sur la spécification JAX-RS et le framework Jersey, permettant des API Web appelées Web Services RESTful.",
+  "lignes": [
+    {
+      "designation": "Version 0.1 du document",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "MAJ Offre technique",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Version 1.0 du document, MAJ Offre technique finale",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Sécurité",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Cryptage",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Gestion d'identité",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Déconnecter automatiquement l'abonnée après un temps n d'inactivité",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Gérer une session utilisateur ainsi que le time out",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Archiver les transactions de service dans base de données pour un audit ultérieur",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Permettre aux informations sensibles, telles que les noms de clients, d'être chiffrées ou supprimées du trafic des messages",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Dissocier l'interface client de la mise en œuvre back-end",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Transformer les nombreuses demandes d'un client en une seule pour réduire le nombre d’allers-retours entre l’application FrontEnd et le Backend",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Migrer l'interface client de la mise en œuvre back-end vers une API Gateway",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Agrégation des services via l'API Gateway",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Mise en cache des données pour améliorer les performances du système",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Rendu statique de plusieurs données et documents pour les applications FrontEnd",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Transformation bidirectionnelle entre REST et SOAP",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Enrichissement automatique des documents XML et JSON à partir de sources telles que des bases de données",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Mapping et invocation : résolution de dépendances",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Livraison et mise en place de logiciel API",
+      "quantite": null,
+      "prix_unitaire_ht": 300000.0,
+      "remise_pct": 50.0,
+      "montant_ht": 150000.0
+    },
+    {
+      "designation": "TVA (19%)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 28500.0
+    },
+    {
+      "designation": "Paiement",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    }
+  ],
+  "montant_ht": 178500.0,
+  "montant_ttc": 178500.0,
+  "jours_homme": null
+}

@@ -1,0 +1,60 @@
+{
+  "document_id": "20",
+  "fichier_source": "ONP-Offre Change manuel SED.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "client": "Office National de la Poste Tunisienne",
+  "date": "05/08/2021",
+  "reference": null,
+  "objet": "Offre de prix",
+  "systemes_concernes": [
+    "SED"
+  ],
+  "prestations_demandees": [
+    "Afficher dans ce cas (avec possibilité d'enrichissement) : date de naissance, qualité de résidence, profession, nationalité, état civil, sexe",
+    "Permettre la saisie de ces données le cas échéant et la création du client",
+    "Ajouter le champ date de déclaration",
+    "Ajouter la saisie obligatoire du CIN ou carte séjour du client",
+    "Ajouter les champs CIN/CS, date de déclaration et montant déclaré dans le fichier de déclaration SED",
+    "Achat BBE confisqués",
+    "Contrôler le champ référence douane (8 caractères numériques significatifs)",
+    "Vente BBE Allocation Touristique simple",
+    "Ajouter le champ montant déclaré",
+    "Contrôler la référence douane dans la vue de déclaration SED",
+    "Ajouter le champ date de déclaration pour certaines opérations",
+    "Ajouter les champs CIN/CS, date de déclaration et montant déclaré et le contrôle sur la référence douane",
+    "Détecter s'il s'agit d'un client existant de la Poste",
+    "Afficher les informations du client (date de naissance, qualité de résidence, profession, nationalité, état civil, sexe)",
+    "Contrôler le champ référence douane pour certaines opérations",
+    "Ajouter le champ montant déclaré pour certaines opérations"
+  ],
+  "references_anterieures": [],
+  "contenu": "Suite aux exigences de la CTAF concernant les données échangées via le système SED des opérations de change manuel et des comptes DC et devises, l'offre concerne l'amélioration des opérations de charge :32J/H. Les modifications proposées incluent l'ajout de la saisie obligatoire du CIN ou carte séjour du client dans plusieurs types d'opérations de change manuel (achat / vente), ainsi que le contrôle sur la référence douane et l'ajout des champs date de déclaration et montant déclaré. La priorité est accordée à ces modifications. Le document propose plusieurs prestations liées à l'enrichissement des informations clients et au contrôle des opérations. Il s'agit notamment de détecter si le client est existant chez la Poste, d'afficher diverses informations du client (date de naissance, qualité de résidence, profession, nationalité, état civil, sexe), de contrôler la référence douane pour certaines opérations, d'ajouter des champs dans les déclarations SED et de mettre en place un contrôle sur la référence douane. La priorité est accordée à l'ajout des champs CIN/CS, date de déclaration et montant déclaré et le contrôle sur la référence douane. Ces modifications doivent être effectuées dans le fichier de déclaration SED change manuel.",
+  "lignes": [
+    {
+      "designation": "Charge :32J/H",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Achat BBE confisqués",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Vente BBE Allocation Touristique simple",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    }
+  ],
+  "montant_ht": null,
+  "montant_ttc": null,
+  "jours_homme": 32.0
+}

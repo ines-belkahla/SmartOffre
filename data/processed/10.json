@@ -1,0 +1,76 @@
+{
+  "document_id": "10",
+  "fichier_source": "2026_BTS-Offre BTSPAY PRO v3.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "client": null,
+  "date": "14/04/2026",
+  "reference": null,
+  "objet": "Mise en œuvre des évolutions UniBank – Projet Mobile Payment Commerçant (BTSPAY.PRO)",
+  "systemes_concernes": [
+    "UniBank",
+    "BTSPAY.PRO"
+  ],
+  "prestations_demandees": [
+    "Journalisation des requêtes/réponses pour audit et traçabilité",
+    "Création d'une opération métier dédiée à l'import du fichier de remise à zéro transmis par la SMT",
+    "Création d'une nouvelle opération métier pour la prise en charge du fichier de remise à zéro de la SMT",
+    "Mise en place d'un état de suivi",
+    "Mise en place d'un état de suivi permettant de visualiser : Statut de la demande, Date d'envoi, Référence externe, Message retour du web-service",
+    "Fonctionnalité de relance automatique ou manuelle en cas d'échec d'appel au service « InscriptionCommerant »",
+    "Une fonctionnalité de relance automatique ou manuelle en cas d'échec d'appel au service « InscriptionCommerant »",
+    "Intégration avec le web-service « InscriptionCommerant » exposé par l'application BTSPAY.PRO (hébergée chez la SMT)",
+    "Mise en place d'un état de suivi pour monitorer le traitement et l'intégration du fichier de remise à zéro de la SMT",
+    "Gestion des Fichiers de Remise à Zéro (SMT)",
+    "Création d'une nouvelle opération métier dédiée à la saisie des demandes de création de wallets professionnels",
+    "Développement d'une opération métier dédiée à l'import du fichier de remise à zéro transmis par la SMT",
+    "Un tableau de bord de suivi permettant : Visualisation des fichiers traités, Nombre d'enregistrements intégrés, Nombre de rejets, Statut global du traitement, Consultation du journal d'erreurs",
+    "Création d'une opération métier de traitement",
+    "Mise en place d'un module d'intégration comprenant : Contrôle de format, Validation des données, Intégration",
+    "Mise en place d'un état de suivi pour monitorer le traitement des demandes de création de wallets professionnels",
+    "Création d'une opération métier dédiée à la saisie et au traitement des demandes de création de wallets professionnels"
+  ],
+  "references_anterieures": [],
+  "contenu": "Dans le cadre du déploiement de l’application BTSPAY.PRO, il est nécessaire d’enrichir le système UniBank pour gérer les demandes d'enrôlement des wallets professionnels et assurer le suivi et la relance des traitements. Il faut également intégrer et monitorer les fichiers de remise à zéro transmis par la SMT. La proposition comprend la gestion des demandes d'enrôlement (wallets professionnels) et la gestion des fichiers de remise à zéro (SMT). Pour les demandes, une opération métier sera créée pour la saisie et le traitement. L'intégration avec le web-service « InscriptionCommerant » sera réalisée via API sécurisée. Un état de suivi sera mis en place pour visualiser le statut de la demande, la date d'envoi, la référence externe et le message retour du web-service. En cas d'échec d'appel au service « InscriptionCommerant », une fonctionnalité de relance automatique ou manuelle sera mise en place. Pour les fichiers de remise à zéro (SMT), un opération métier dédiée à l'import du fichier sera développée. L'offre propose la mise en place d'une fonctionnalité de relance automatique ou manuelle pour le service « InscriptionCommerant ». Elle inclut également la gestion des fichiers SMT, avec la création d'une opération métier dédiée à l'import du fichier de remise à zéro. Un module d'intégration est mis en place, comprenant des contrôles de format, des validations des données et une intégration. En outre, un état de suivi sera mis en place avec un tableau de bord permettant la visualisation des fichiers traités, le nombre d'enregistrements intégrés, le nombre de rejets, le statut global du traitement ainsi que la consultation du journal d'erreurs.",
+  "lignes": [
+    {
+      "designation": "Gestion des Demandes d'Enrôlement (Wallets Professionnels)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Intégration avec le web-service « InscriptionCommerant »",
+      "quantite": "75J/H",
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Mise en place d'un état de suivi",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Fonctionnalité de relance automatique ou manuelle",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Gestion des Fichiers de Remise à Zéro (SMT)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    }
+  ],
+  "montant_ht": null,
+  "montant_ttc": null,
+  "jours_homme": 75.0
+}

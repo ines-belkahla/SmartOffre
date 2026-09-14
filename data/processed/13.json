@@ -1,0 +1,138 @@
+{
+  "document_id": "13",
+  "fichier_source": "BTS-Offre BTSPAY PRO v2.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "client": null,
+  "date": "14/04/2026",
+  "reference": null,
+  "objet": "Mise en œuvre des évolutions UniBank – Projet Mobile Payment Commerçant (BTSPAY.PRO)",
+  "systemes_concernes": [
+    "UniBank",
+    "BTSPAY.PRO"
+  ],
+  "prestations_demandees": [
+    "Journalisation des requêtes/réponses pour audit et traçabilité",
+    "Création d'une opération métier dédiée à l'import du fichier de remise à zéro transmis par la SMT",
+    "Création d'une nouvelle opération métier pour la prise en charge du fichier de remise à zéro de la SMT",
+    "Mise en place d'un état de suivi",
+    "Mise en place d'un état de suivi permettant de visualiser : Statut de la demande, Date d'envoi, Référence externe, Message retour du web-service",
+    "Fonctionnalité de relance automatique ou manuelle en cas d'échec d'appel au service « InscriptionCommerant »",
+    "Intégration avec le web-service « InscriptionCommerant » exposé par l'application BTSPAY.PRO (hébergée chez la SMT)",
+    "Mise en place d'un état de suivi pour monitorer le traitement et l'intégration du fichier de remise à zéro de la SMT",
+    "Gestion des Fichiers de Remise à Zéro (SMT)",
+    "Création d'une nouvelle opération métier dédiée à la saisie des demandes de création de wallets professionnels",
+    "Développement d'une opération métier dédiée à l'import du fichier de remise à zéro transmis par la SMT",
+    "Un tableau de bord de suivi permettant : Visualisation des fichiers traités, Nombre d'enregistrements intégrés, Nombre de rejets, Statut global du traitement, Consultation du journal d'erreurs",
+    "Création d'une opération métier de traitement",
+    "Mise en place d'un module d'intégration comprenant : Contrôle de format, Validation des données, Intégration",
+    "Mise en place d'un état de suivi pour monitorer le traitement des demandes de création de wallets professionnels",
+    "Création d'une opération métier dédiée à la saisie et au traitement des demandes de création de wallets professionnels"
+  ],
+  "references_anterieures": [],
+  "contenu": "Dans le cadre du déploiement de l’application BTSPAY.PRO, il est nécessaire d’enrichir le système UniBank pour gérer les demandes d'enrôlement des wallets professionnels, assurer le suivi et la relance des traitements, et intégrer et monitorer les fichiers de remise à zéro transmis par la SMT. Des opérations métier seront créées pour interagir avec le service web nommé «InscriptionCommercant» et un état de suivi sera mis en place pour visualiser l'état des demandes et permettre une relance automatique ou manuelle en cas d'échec. De plus, une opération métier sera développée pour traiter les fichiers de remise à zéro avec un état de suivi pour monitorer le traitement et l'intégration. La proposition comprend la gestion des demandes d'enrôlement (wallets professionnels) et des fichiers de remise à zéro (SMT). Elle inclut la création d'une opération métier dédiée, l'intégration avec le web-service InscriptionCommerant, la journalisation des requêtes/réponses pour audit et traçabilité, ainsi qu'un état de suivi. En outre, une fonctionnalité de relance automatique ou manuelle est proposée en cas d'échec d'appel au service InscriptionCommerant.",
+  "lignes": [
+    {
+      "designation": "Création d'une nouvelle opération métier dédiée à la saisie des demandes de création de wallets professionnels",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Mise en place d'un état de suivi pour monitorer le traitement des demandes de création de wallets professionnels",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Création d'une nouvelle opération métier pour la prise en charge du fichier de remise à zéro de la SMT",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Mise en place d'un état de suivi pour monitorer le traitement et l'intégration du fichier de remise à zéro de la SMT",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Gestion des Demandes d'Enrôlement (Wallets Professionnels)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Intégration avec le web-service « InscriptionCommerant »",
+      "quantite": null,
+      "prix_unitaire_ht": 48000.0,
+      "remise_pct": null,
+      "montant_ht": 48000.0
+    },
+    {
+      "designation": "Mise en place d'un état de suivi",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Fonctionnalité de relance automatique ou manuelle",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Création d'une opération métier dédiée à l'import du fichier de remise à zéro",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Fonctionnalité de relance automatique ou manuelle en cas d'échec d'appel au service « InscriptionCommerant »",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Gestion des Fichiers de Remise à Zéro (SMT)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Création d'une opération métier de traitement",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Développement d'une opération métier dédiée à l'import du fichier de remise à zéro transmis par la SMT",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Mise en place d'un module d'intégration comprenant : Contrôle de format, Validation des données, Intégration",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    }
+  ],
+  "montant_ht": 48000.0,
+  "montant_ttc": 57120.0,
+  "jours_homme": null
+}

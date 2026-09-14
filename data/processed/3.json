@@ -1,0 +1,47 @@
+{
+  "document_id": "3",
+  "fichier_source": "Demande_3.pdf",
+  "type": "demande",
+  "categorie": "demande_service",
+  "origine": "extraite",
+  "valide": null,
+  "raison": null,
+  "client": "BANQUE TUNISIENNE DE SOLIDARITÉ",
+  "date": "28 DEC. 2020",
+  "reference": null,
+  "objet": "Demande d'offre de service.",
+  "paired_document_id": "6",
+  "pairing_method": "manual",
+  "systemes_concernes": [
+    "UniB@nk",
+    "MOURABHA",
+    "IJARA",
+    "Recouvrement et Contentieux",
+    "LDAP"
+  ],
+  "prestations_demandees": [
+    "Fournir une offre de service",
+    "Fournir un dossier technique contenant les aspects détaillés dans l'annexe ci-joint à la présente correspondance",
+    "Préciser les prérequis techniques",
+    "Fournir un planning de réalisation détaillé",
+    "Proposer un plan qualité de projet",
+    "Décrire la méthodologie de migration du code source",
+    "Détailer le scénario de migration vers la nouvelle version du système UniB@nk",
+    "Présenter la méthode des tests et les outils à utiliser",
+    "Fournir une méthode de gestion des versions avec les outils techniques",
+    "Proposer une méthode de tests de performance et de charge, ainsi que les outils à utiliser",
+    "Interfaçage avec LDAP"
+  ],
+  "references_anterieures": [
+    "Contrat de marché d'acquisition et de mise en œuvre du système global bancaire UniB@nk entre la BTS et MedSoft (07403046)",
+    "Contrat de marché d'acquisition des licences du système global bancaire UniB@nk entre la BTS et Manager Partner Software (29 janvier 2014)",
+    "Contrat de marché d'acquisition de licences d'utilisation du produit Islamique 'MOURABHA' entre la BTS et Manager Partner Software (14 décembre 2015)",
+    "Contrat de marché relatif à la Consultation N°12/2017 (2ème Avis) 'Développement et Implémentation d'un Module de Financement Islamique IJARA' entre la BTS et Manager Partner Software (16 novembre 2017)",
+    "Contrat de Marché entre la BTS et la société Manager Partner Software, objet de l'Appel d'Offres N°l/2016 (2ème Avis) 'Acquisition et Mise en Place d'un Logiciel de Recouvrement et Contentieux' (23 mai 2017)"
+  ],
+  "contenu": "Dans le cadre de la modernisation de son système d'information et en application de son plan stratégique informatique, la Banque se propose de migrer le code source des ressources informatiques du système global bancaire UniB@nk, du système 'MOURABHA', du système IJARA, du système Recouvrement et Contentieux ainsi que tous les points d'améliorations apportés au système global bancaire UniB@nk (Consolidation, télécompensation, déclarations SED, et autres), actuellement en production, vers la dernière version du serveur d'applications ORACLE. L'annexe détaille plusieurs aspects du projet de migration vers la nouvelle version du système UniB@nk. Il s'agit des prérequis techniques, d'un planning de réalisation détaillé avec des jalons et des phases identifiées, d'un plan qualité de projet, d'une méthodologie de migration du code source, d'un scénario de migration vers la nouvelle version du système UniB@nk, d'une méthode des tests, d'une méthode de gestion des versions, ainsi que d'une méthode de tests de performance et de charge. Tous les outils techniques proposés doivent être détaillés avec leur version, environnement, lien URI de l'éditeur et autres. Les travaux relatifs à la migration du code source vers le serveur d'applications Oracle seront réalisés par les équipes Manager Partner Software.",
+  "lignes": [],
+  "montant_ht": null,
+  "montant_ttc": null,
+  "jours_homme": null
+}

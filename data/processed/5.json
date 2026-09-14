@@ -1,0 +1,268 @@
+{
+  "document_id": "5",
+  "fichier_source": "Offre_2.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "valide": null,
+  "raison": null,
+  "client": null,
+  "date": "27/05/2024",
+  "reference": null,
+  "objet": "Demande d'amélioration pour la préparation d'un module de mobile payment Phase II",
+  "systemes_concernes": [
+    "UniB@nk",
+    "Cash Out",
+    "PSB",
+    "UniBank",
+    "CBS",
+    "Wallet",
+    "PMP"
+  ],
+  "prestations_demandees": [
+    "Au niveau du module agence, ajouter une opération permettant d'effectuer une opération de CASH-OUT en espèce avec OTP, cette opération devra communiquer avec la Solution Mobile Payment moyennant les WS indiqués en Annexe.",
+    "Créer une instance 'Retrait Wallet en espèces' et apurer cette instance avec le code autorisation si positive",
+    "Afficher Message d'erreur à afficher selon le code retour (voir liste des codes retour du WS Initiation Cash In) si Réponse négative",
+    "Enrichir les contrôles spécifiés et exigés au niveau de la PSB",
+    "Historique des transactions client",
+    "Invoyer la PMP pour demander le statut de la transaction précédente (confirmation alimentation) si timeout",
+    "Réservation du Terminal",
+    "Gérer l'erreur 'Msisdn inexistant'",
+    "Migrer le code source vers Oracle",
+    "Méthode de cash out",
+    "Ajouter une opération de CASH-IN",
+    "Au niveau du module agence, ajouter une opération permettant d'effectuer une opération de CASH-OUT en espèce avec OTP",
+    "Exploiter les besoins demandés et contraintes imposées",
+    "Création de l’instance « Alimentation Wallet par Virement en attente de compensation » avec comme Statut de la transaction « Confirmée » si Réponse positive et statut « Autorisé »",
+    "Au niveau du module agence, ajouter une opération permettant d'effectuer une opération de CASH-IN en espèce",
+    "Au niveau du module agence, ajouter une opération permettant d'effectuer une opération de CASH-IN par virement, cette opération devra communiquer avec la Solution Mobile Payment moyennant les WS indiqués en Annexe.",
+    "Afficher un message d'erreur selon le code retour",
+    "Consultation Solde",
+    "Contrôler l'Msisdn, du Numéro du Wallet et du Numéro de compte (un critère et un seul obligatoire)",
+    "Méthode de génération otp",
+    "Gérer les erreurs selon le code retour du WS Get Transaction Status",
+    "Pour chaque Web services à invoquer, il y a lieu de créer un webservice traducteur qui permet de traduire webservice SOAP en webservice REST",
+    "Afficher Message d'erreur « Nom/Prénom non conformes » ou « Wallet non conforme » si Réponse positive",
+    "Créer une instance 'Retrait Wallet en Espèces en attente de compensation'",
+    "Afficher Message d'erreur « Time Out Appel Initiation Cash In » si Timeout",
+    "Méthode d'annulation de cash out",
+    "Liberer le terminal",
+    "Mettre à jour le WS REST exposé au SMP pour accepter les demandes d'ouverture des wallets de la SMP sans carte bancaire.",
+    "Contrôle « Msisdn inexistant ou non rattaché à un Wallet Actif »",
+    "Au niveau des modules d'engagement classique et Mourabaha, ajouter la possibilité de payer un montant de Fond de roulement client directement dans l'un de ses wallets tout en utilisant une opération distincte de celle du CAH-IN par virement",
+    "Afficher Message d'erreur à afficher selon le code retour (voir liste des codes retour du WS Get Transaction Status) ou Statut de la transaction « Non Confirmée » si Réponse négative ou statut autre que « Autorisé »",
+    "Conformité des messages d'erreurs à l'UX adoptée par la PSB",
+    "Invoyer la « PMP » pour Initialer l'alimentation du Wallet",
+    "Création de l'instance Alimentation Wallet en espèces en attente de compensation",
+    "Au niveau du module agence, ajouter une opération permettant d'effectuer une opération de CASH-IN en espèce, cette opération devra communiquer avec la Solution Mobile Payment moyennant les WS indiqués en Annexe.",
+    "Au niveau du module agence, ajouter une opération permettant d'effectuer une opération de CASH-OUT en espèce sans OTP",
+    "Invoyer la PMP pour initialiser l'alimentation du Wallet",
+    "Invoquer la PMP pour demander le Cash Out Wallet",
+    "Au niveau du module agence, ajouter une opération permettant d'effectuer une opération de CASH-OUT en espèces sans OTP, cette opération devra communiquer avec la Solution Mobile Payment moyennant les WS indiqués en Annexe.",
+    "Alimentation par virement d'un Wallet au niveau des Guichets de la banque",
+    "Réservation du Terminal (type Cash In)",
+    "Afficher Message d'erreur « Time Out Appel Get Transaction Status » si Time Out",
+    "Libération du Terminal",
+    "Au niveau des modules d'engagement classique et Mourabaha, ajouter la possibilité de payer un montant de Fond de roulement client directement dans l'un de ses wallets tout en utilisant une opération distincte de celle du CAH-IN par virement, cette opération devra communiquer avec la Solution Mobile Payment moyennant les WS indiqués en Annexe.",
+    "Gérer l'erreur 'Wallet inexistant'",
+    "Réservation du Terminal (Type Cash Out)",
+    "Créer une instance 'Retrait Wallet en espèces en attente de compensation' et apurer cette instance avec le code autorisation si timeout ou réponse négative",
+    "Création de l’instance « Alimentation Wallet par Virement en attente de compensation »",
+    "Contrôle des critères obligatoires (Msisdn, Numéro du Wallet ou Numéro de compte)",
+    "Gérer l'erreur 'Compte inexistant'",
+    "Contrôle « Compte à débiter inexistant »",
+    "Invocar la PMP pour demander le Cash Out Wallet",
+    "Contrôle de la disponibilité du solde (avec gestion éventuelle des autorisations de dépassement, selon les pratiques de la banque)",
+    "Mettre à jour WS SOAP du CBS exposé au MGMP pour accepter les demandes d'ouverture des wallets de la SMP sans carte bancaire.",
+    "Gérer les messages d'erreur lors de l'alimentation du Wallet",
+    "Créer une instance 'Alimentation Wallet par Virement en attente de compensation'",
+    "Invoyer la « PMP » pour demander le statut de la transaction précédente (confirmation alimentation) si Timeout",
+    "Invoyer la PMP pour demander la confirmation de l'alimentation du Wallet",
+    "Comptabiliser la transaction pour un timeout ou une réponse négative",
+    "Dernière transaction cash out",
+    "Au niveau du module agence, ajouter une opération permettant d'effectuer une opération de CASH-IN par virement",
+    "Comptabiliser la transaction pour une réponse positive"
+  ],
+  "references_anterieures": [],
+  "contenu": "Le système actuel UniBank est limité au JDK 1.4 qui ne permet pas de gérer les API REST, mais il peut gérer les API SOAP. Le protocole de communication avec la plateforme mobile paiement est basé sur les API REST et doit passer par une application intermédiaire pour traduire REST → SOAP et inversement, déployée sous Weblogic 12c. Les web services à développer seront conformes à l'architecture suivante. Les fonctions demandées incluent la mise à jour des WS REST et SOAP pour accepter les demandes d'ouverture de wallets sans carte bancaire, ainsi que l'ajout d'opérations CASH-IN et CASH-OUT en espèce avec ou sans OTP dans différents modules du CBS. Les équipes de la BTS sont disponibles pour expliciter les besoins demandés et contraintes imposées. Les contrôles spécifiés et exigés au niveau de la PSB doivent être enrichis en respectant l'usage et standards existants. Les messages d'erreurs doivent être conformes à l'UX adoptée par la PSB. L'alimentation en espèces d'un Wallet se traduit par la saisie du MSISDN, CIN, montant, appel au WS Initiation Cash In pour initier l'alimentation, contrôle des données retournées par PMP, appel au WS Confirmation Cash In pour confirmer l'alimentation. En cas de timeout ou absence de retour, invoquer le WS Get Transaction Status pour s'enquérir du statut de la transaction. La création d'une instance 'Alimentation Wallet en Espèces en attente de compensation' est nécessaire après réception et traitement quotidien de la compensation. L'enregistrement de la transaction 'Alimentation espèces d'un Wallet' est également requis. Le processus implique plusieurs étapes pour la confirmation d'alimentation de Wallet en espèces. Si un Time Out se produit lors du Get Transaction Status, un message d'erreur est généré et une instance 'Alimentation Wallet en espèces en attente de compensation' est créée avec le statut non confirmé. Si la réponse négative ou le statut de transaction ne correspond pas à 'Autorisé', des messages d'erreur sont affichés selon les codes retour. Si la réponse positive et le statut de transaction correspondent à 'Autorisé', une instance 'Alimentation Wallet en espèces en attente de compensation' est créée avec le statut confirmé, et la transaction est comptabilisée. Pour l'Initiation Cash In, un contrôle de l'Msisdn est effectué, puis une PMP est envoyée pour initialiser l'alimentation du Wallet. Si un Time Out se produit lors de cette étape, un message d'erreur est généré. Si la réponse négative, des messages d'erreur sont affichés selon les codes retour. Si la réponse positive, des messages d'erreur spécifiques sont affichés et une PMP est envoyée pour demander la confirmation de l'alimentation du Wallet. L'alimentation du Wallet est gérée via l'envoi de la PMP pour confirmer l'alimentation. Si une erreur 'Wallet non conforme' se produit, le terminal est libéré et des messages d'erreur sont affichés en fonction des conditions spécifiques. Pour les erreurs de timeout ou de code retour négatif, des actions spécifiques sont prises pour résoudre l'erreur. L'alimentation par virement nécessite la saisie du MSISDN, du compte à débiter et du montant du virement. Si les données retournées par la PMP ne sont pas conformes, une vérification est effectuée via le WS Get Transaction Status pour confirmer l'authentification de la transaction. Le document décrit les procédures pour gérer divers messages d'erreur lors de l'alimentation du Wallet et l'initialisation de ce processus. Il inclut également des instructions sur la gestion des timeouts et des réponses négatives, ainsi que la création d'instances 'Alimentation Wallet par Virement en attente de compensation'. Le processus d'alimentation du wallet par virement en attente de compensation implique plusieurs étapes, y compris le contrôle des données entrantes, l'initialisation de la transaction, la gestion des erreurs et la confirmation de la transaction. Si une erreur se produit lors de l'initialisation (timeout ou code retour non 000), une nouvelle instance est créée avec les mêmes données. Le processus inclut également le contrôle du solde disponible, la réservation du terminal pour le cash in, et la gestion des timeouts et erreurs lors de la récupération du statut de transaction. 3.3.2 Si Réponse négative (Code Retour différent de 000) : afficher un message d'erreur selon le code retour. 3.3.3 Si Réponse positive (Code Retour égal à 000) : créer une instance 'Alimentation Wallet par Virement en attente de compensation'. Comptabilisation de la transaction : débit du compte du donneur d'ordre, crédit de l'alimentation wallet par virement en attente de compensation. Créer une transaction 'Alimentation Wallet par Virement'. Annexe 3 : ajouter un nouveau mode de règlement 'Wallet' avec un champ pour sélectionner le wallet approprié. Annexe 4 : retrait d'espèces au niveau des guichets de la banque en présence du client porteur du mobile. Le client doit initier la transaction via son application mobile pour récupérer un OTP à communiquer au guichetier. Au niveau PSB, la saisie exclusivement de l'Msisdn, le numéro du wallet ou le compte rattaché au wallet, et le montant à alimenter, suivi de la saisie de l'OTP. Manager Partner Software : appeler le WS Cash Out pour lancer le retrait Wallet. En cas d'absence de retour (timeout), invocer le WS Get Transaction Status pour enquérir du statut de la transaction et savoir si elle a été autorisée ou non. Créer une instance 'Retrait Wallet en Espèces en attente de compensation'. Enregistrer la transaction 'Retrait espèces d'un wallet' avec des messages d'erreur spécifiques. Le document décrit les procédures à suivre en cas d'erreurs lors du retrait de portefeuille en espèces. Il traite des erreurs liées au Msisdn, au Wallet et au Compte, ainsi que des timeouts et des réponses négatives. Des instances sont créées pour gérer ces erreurs et des transactions sont comptabilisées. Le processus inclut également la réservation du terminal et l'invocation de la PMP pour demander le statut de la transaction précédente en cas de timeout. Le traitement consiste en plusieurs étapes. Tout d'abord, il faut contrôler l'un des critères obligatoires (Msisdn, Numéro du Wallet ou Numéro de compte). Ensuite, le terminal est réservé et la PMP est invoquée pour demander le Cash Out Wallet. Si un timeout se produit, une demande de statut de transaction précédente est faite via l'WS Get Transaction Status. Si la réponse est négative (code retour différent de 000) ou si le statut de la transaction n'est pas 'Autorisé', des messages d'erreur sont affichés et certaines instances sont créées avec un statut non confirmé. En cas de réponse positive, une instance 'Retrait Wallet en espèces en attente de compensation' est créée avec un statut confirmé et la transaction est comptabilisée. Si le WS Get Transaction Status retourne un code retour différent de 000, des messages d'erreur sont affichés. Enfin, si toutes les étapes sont positives, une instance 'Retrait Wallet en espèces' est créée avec un statut confirmé et la transaction est comptabilisée.",
+  "lignes": [
+    {
+      "designation": "WS Initiation Cash In",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "WS Confirmation Cash In",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "WS Get Transaction Status",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Prestation de service",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Initiation cashIn",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Confirmation CashIn",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "CashInGetTransactionStatus",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Méthode de getTokenOTP",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Méthode de génération otp",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Méthode de cash out",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Méthode d'annulation de cash out",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Dernière transaction cash out",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Consultation Solde",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Historique des transactions client",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Mettre à jour le WS REST exposé au SMP pour accepter les demandes d'ouverture des wallets de la SMP sans carte bancaire.",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Mettre à jour WS SOAP du CBS exposé au MGMP pour accepter les demandes d'ouverture des wallets de la SMP sans carte bancaire.",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Au niveau du module agence, ajouter une opération permettant d'effectuer une opération de CASH-IN en espèce, cette opération devra communiquer avec la Solution Mobile Payment moyennant les WS indiqués en Annexe.",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Au niveau du module agence, ajouter une opération permettant d'effectuer une opération de CASH-IN par virement, cette opération devra communiquer avec la Solution Mobile Payment moyennant les WS indiqués en Annexe.",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Au niveau des modules d'engagement classique et Mourabaha, ajouter la possibilité de payer un montant de Fond de roulement client directement dans l'un de ses wallets tout en utilisant une opération distincte de celle du CAH-IN par virement, cette opération devra communiquer avec la Solution Mobile Payment moyennant les WS indiqués en Annexe.",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Au niveau du module agence, ajouter une opération permettant d'effectuer une opération de CASH-OUT en espèce avec OTP, cette opération devra communiquer avec la Solution Mobile Payment moyennant les WS indiqués en Annexe.",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Au niveau du module agence, ajouter une opération permettant d'effectuer une opération de CASH-OUT en espèces sans OTP, cette opération devra communiquer avec la Solution Mobile Payment moyennant les WS indiqués en Annexe.",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Pour chaque Web services à invoquer, il y a lieu de créer un webservice traducteur qui permet de traduire webservice SOAP en webservice REST",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "TOTAL HTVA",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 176400.0
+    },
+    {
+      "designation": "TVA(19%)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 33516.0
+    },
+    {
+      "designation": "TOTAL TTC",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 209916.0
+    }
+  ],
+  "montant_ht": null,
+  "montant_ttc": 209916.0,
+  "jours_homme": null
+}

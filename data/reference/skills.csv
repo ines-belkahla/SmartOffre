@@ -1,0 +1,23 @@
+code,name,suggested_profiles,keywords,active
+JAVA,Java,DEV;ARCH,java;spring,true
+PYTHON,Python,DEV;QA;DEVOPS,python;django;fastapi,true
+DOTNET,.NET,DEV;ARCH,.net;c#;asp.net,true
+JAVASCRIPT,JavaScript,DEV,javascript;node.js;nodejs,true
+TYPESCRIPT,TypeScript,DEV,typescript,true
+REACT,React,DEV,react;reactjs,true
+ANGULAR,Angular,DEV,angular,true
+REST_API,API REST,DEV;INTEGRATION;ARCH,api rest;restful,true
+ORACLE,Oracle,DBE;DEV;ARCH,oracle,true
+POSTGRESQL,PostgreSQL,DBE;DEV;ARCH,postgresql;postgres,true
+JENKINS,Jenkins,DEVOPS;DEV,jenkins,true
+DOCKER,Docker,DEVOPS;DEV;INFRA,docker,true
+KUBERNETES,Kubernetes,DEVOPS;INFRA;ARCH,kubernetes;k8s,true
+GIT,Git,DEV;DEVOPS;QA,git;gitlab;github,true
+LINUX,Linux,DEVOPS;INFRA;SECURITY,linux;unix,true
+SELENIUM,Selenium,QA,selenium,true
+CYPRESS,Cypress,QA,cypress,true
+OAUTH,OAuth / OpenID,SECURITY;INTEGRATION;DEV,oauth;openid;oidc,true
+IAM,IAM,SECURITY;INFRA,identity and access;gestion des identites;iam,true
+NETWORK,Reseaux,INFRA;SECURITY,reseau;network;tcp/ip,true
+PLSQL,PL/SQL,DBE;DEV,pl/sql;plsql,true
+TEST_API,Tests API,QA;INTEGRATION,test api;tests api;postman,true

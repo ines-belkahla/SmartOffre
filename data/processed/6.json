@@ -1,0 +1,43 @@
+{
+  "document_id": "6",
+  "fichier_source": "Offre_3.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "valide": null,
+  "raison": null,
+  "client": "Banque Tunisienne de Solidarité",
+  "date": "30/09/2019",
+  "reference": null,
+  "objet": "Offre de service",
+  "paired_document_id": "3",
+  "pairing_method": "manual",
+  "systemes_concernes": [
+    "Oracle WebLogic 12c",
+    "Recouvrement et Contentieux",
+    "UniB@nk",
+    "MOURABHA",
+    "IJARA"
+  ],
+  "prestations_demandees": [
+    "Configurer Oracle WebLogic 12c pour accéder à l'annuaire des utilisateurs et à la base de données Oracle 11g",
+    "Migration de tout le système UniB@nk y compris le système \"MOURABHA\", le système IJARA, le système Recouvrement et Contentieux ainsi que tous les points d'améliorations apportés au système global bancaire UniB@nk (Consolidation, télécompensation, déclarations SED, et autres)"
+  ],
+  "references_anterieures": [
+    "demande d'effort commercial N°1857/2019",
+    "demande d'effort commercial N°2240/2019"
+  ],
+  "contenu": "Migration du code source de l'ensemble des ressources informatiques des systèmes UniB@nk, MOURABHA, IJARA et Recouvrement et Contentieux vers la dernière version du serveur d'applications. Améliorations apportées au système global bancaire UniB@nk incluant Consolidation, télécompensation, déclarations SED, etc. Nous livrons au début de la phase 2, un cahier de recette contenant toutes les ressources à tester par les équipes de test de la solution livrée regroupées par module pour faciliter la recette de la solution.",
+  "lignes": [
+    {
+      "designation": "Migration de tout le système UniB@nk y compris le système \"MOURABHA\", le système IJARA, le système Recouvrement et Contentieux ainsi que tous les points d'améliorations apportés au système global bancaire UniB@nk (Consolidation, télécompensation, déclarations SED, et autres)",
+      "quantite": null,
+      "prix_unitaire_ht": 278000.0,
+      "remise_pct": 40.0,
+      "montant_ht": 166800.0
+    }
+  ],
+  "montant_ht": 166800.0,
+  "montant_ttc": null,
+  "jours_homme": null
+}

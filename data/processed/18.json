@@ -1,0 +1,84 @@
+{
+  "document_id": "18",
+  "fichier_source": "Offre-Tech-PlateformeWeb.pdf",
+  "type": "offre",
+  "categorie": "offre_service",
+  "origine": "extraite",
+  "client": null,
+  "date": null,
+  "reference": null,
+  "objet": "SOLUTION E-BANKING",
+  "systemes_concernes": [
+    "Espace privé",
+    "Plateforme WEB"
+  ],
+  "prestations_demandees": [
+    "Utilisation du framework Symfony pour les solutions web",
+    "Gestion des abonnements",
+    "Version PHP 7.1 / 7.2",
+    "Module de connexion aux APIs des web services",
+    "Développement de projet selon la méthodologie Scrum",
+    "Version Web Mobile aux Clients",
+    "Rapport",
+    "Édition et états",
+    "API & Librairies : Google Charts, ReCaptcha Google, JQUERY/Ajax",
+    "Configuration des services",
+    "UI/UX Design avec Adobe XD, Photoshop et Illustrator"
+  ],
+  "references_anterieures": [],
+  "contenu": "La plateforme est basée sur l'architecture MVC (Modèle/Vue/Contrôleur). Le contrôleur génère la réponse à la requête HTTP/HTTPS, le modèle gère les données et la vue affiche les pages. L'équipe comprend 2 développeurs web, 1 intégrateur web et mobile, 1 designer UI/UX et 1 chef de projet en développement web & mobile. La plateforme comporte deux modules : l'espace public accessible à tous et l'espace privé pour les clients avec des services E-Banking. Une version web mobile est également prévue. Le travail sera concentré sur l'intégration uniquement de la version Web Mobile pour les clients via leurs Smartphones, créant une template mobile différente de celle de la plateforme Desktop Responsive. Les templates Desktop et Mobile utilisent les mêmes contrôleurs d'application. Le framework Symfony est utilisé pour la sécurité avec des protections contre l'injection SQL, les attaques CSRF et XSS. Il offre également des performances optimisées grâce à un système de cache et une gestion des URL parlante.",
+  "lignes": [
+    {
+      "designation": "Développement de projet",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Utilisation du framework Symfony",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "UI/UX Design",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "API & Librairies",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Module de connexion aux APIs des web services",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "Version PHP 7.1 / 7.2",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    },
+    {
+      "designation": "SQL SERVICES (SARL Capital)",
+      "quantite": null,
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": 50000.0
+    }
+  ],
+  "montant_ht": 50000.0,
+  "montant_ttc": null,
+  "jours_homme": null
+}

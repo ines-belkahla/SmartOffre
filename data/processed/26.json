@@ -1,0 +1,34 @@
+{
+  "document_id": "26",
+  "fichier_source": "ONP-offre Swift MX.pdf",
+  "type": "offre",
+  "categorie": "demande_service",
+  "origine": "extraite",
+  "client": "Office National de la Poste Tunisienne",
+  "date": "30/07/2025",
+  "reference": null,
+  "objet": "Offre de services",
+  "systemes_concernes": [
+    "UNIPOST"
+  ],
+  "prestations_demandees": [
+    "Migrer notre module actuel intégré à UNIPOST de génération des fichiers VGM vers le nouveau format MX",
+    "Concevoir et développer le nouveau module conforme au format MX imposé par SWIFT",
+    "Intégrer et tester fonctionnellement le nouveau module",
+    "Mettre en production le nouveau module"
+  ],
+  "references_anterieures": [],
+  "contenu": "Dans le cadre de la mise en conformité avec les exigences de la norme SWIFT, nous envisageons de migrer notre module actuel intégré à UNIPOST de génération des fichiers VGM vers le nouveau format MX. Le nouveau module devra prendre en charge les fichiers en format MX. Les flux sortants seront Unipost => SWIFT et les flux entrants SWIFT => Unipost. L'analyse de l'existant et des spécificités du module VGM actuel, la conception et le développement du nouveau module conforme au format MX imposé par SWIFT, l'intégration et les tests fonctionnels, ainsi que la mise en production seront réalisées. Des questions restent à clarifier : est-il demandé de gérer l'authentification par certificat dans les échanges MX ? Quels canaux de communication utiliser (API REST, SFTP, etc.) ? Quels types de messages MX à prendre en charge et à échanger ?",
+  "lignes": [
+    {
+      "designation": "Charge",
+      "quantite": "80J/H",
+      "prix_unitaire_ht": null,
+      "remise_pct": null,
+      "montant_ht": null
+    }
+  ],
+  "montant_ht": null,
+  "montant_ttc": null,
+  "jours_homme": 80.0
+}
