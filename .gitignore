@@ -4,6 +4,7 @@ __pycache__/
 .venv/
 venv/
 vstage/
+vstage2/
 .env
 **/.env
 .env.local

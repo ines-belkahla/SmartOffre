@@ -4,13 +4,15 @@ Step-by-step guide to deploy and run the project with Jenkins and Oracle.
 
 ## Prerequisites
 
-| Tool | Version | Check |
-|------|---------|-------|
-| Python | 3.12+ | `python --version` |
-| Node.js | 20+ | `node --version` |
-| Docker Desktop | Latest | `docker --version` |
-| Oracle Database | 19c+ | Ask DBA for connection details |
-| Jenkins | Latest | Ask DevOps for access |
+| Tool | Version | Check | Notes |
+|------|---------|-------|-------|
+| Python | 3.12+ | `python --version` | Virtual environment |
+| Node.js | 20+ | `node --version` | Frontend React/Vite |
+| Docker Desktop | Latest | `docker --version` | Services container |
+| LibreOffice | 7.0+ | `soffice --version` | Required for DOCX-to-PDF conversion |
+| Oracle Database | 19c+ | Ask DBA for connection details | Production target (3-letter tables) |
+| PostgreSQL | 15+ | `psql --version` | Local development alternative |
+| Jenkins | Latest | Ask DevOps for access | CI/CD deployment target |
 
 ## 1. Clone and configure
 

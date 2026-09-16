@@ -39,14 +39,15 @@ class PortableEnum(TypeDecorator[StrEnum]):
     impl = String
     cache_ok = True
 
-    def __init__(self, enum_class: type[StrEnum], name: str) -> None:
+    def __init__(self, enum_class: type[StrEnum], name: str, native_enum: bool = True) -> None:
         self.enum_class = enum_class
         self.enum_name = name
+        self.native_enum = native_enum
         self.length = max(len(member.value) for member in enum_class)
         super().__init__(length=self.length)
 
     def load_dialect_impl(self, dialect: Dialect) -> TypeEngine[Any]:
-        if dialect.name == "postgresql":
+        if dialect.name == "postgresql" and self.native_enum:
             return dialect.type_descriptor(
                 Enum(
                     self.enum_class,

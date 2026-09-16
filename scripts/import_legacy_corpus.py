@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 
+from dotenv import load_dotenv
 from sqlalchemy import create_engine, select
 from sqlalchemy.orm import Session
 
@@ -115,6 +116,10 @@ def import_documents(database_url: str, documents: list[dict]) -> tuple[int, int
 
 
 def main() -> None:
+    repo_root = Path(__file__).resolve().parents[1]
+    load_dotenv(repo_root / ".env")
+    load_dotenv(repo_root / "backend" / ".env")
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--source",

@@ -114,7 +114,9 @@ J/H, le calcul financier, la devise, les validations et les exports.
 - Node.js 20 ou plus recent
 - Docker et Docker Compose (pour Redis)
 - Ollama
-- Oracle Database 19c+ (ou PostgreSQL pour le developpement local)
+- LibreOffice (`soffice` dans le PATH ou configure dans `OFFER_APP_SOFFICE_COMMAND`)
+- Poppler (`pdftoppm` pour la conversion PDF/OCR)
+- Oracle Database 19c+ (avec convention de nommage à 3 lettres pour la production) ou PostgreSQL pour le développement local
 - Jenkins (pour le deploiement CI/CD)
 
 ## Configuration
@@ -373,13 +375,21 @@ du tableau abandonne volontairement l'ancienne tracabilite automatique.
 
 ## Tests
 
+Tests unitaires et d'intégration backend (FastAPI, modèles, workflow complet, RBAC et tickets):
+
 ```powershell
-python -m pytest -q
+python -m pytest -v
 ```
 
-Les tests utilisent des sorties Ollama simulees et ne modifient pas le corpus
-de production. Un test reel de generation necessite Ollama et doit etre fait
-depuis l'interface.
+Tests d'interface frontend (Vite / Vitest / React Testing Library):
+
+```powershell
+Set-Location frontend
+npm run typecheck
+npm run test
+```
+
+La suite backend comprend des tests unitaires rapides ainsi que des tests d'intégration complets de bout en bout (`test_integration_workflow.py`) validant le cycle ingénieur -> directeur -> tickets sans nécessiter Ollama. Un test réel de génération par IA nécessite Ollama en cours d'exécution.
 
 ## Stockage actuel
 

@@ -43,8 +43,8 @@ from offer_api.domain.enums import (
 )
 
 
-def database_enum(enum_class: type[StrEnum], name: str) -> PortableEnum:
-    return PortableEnum(enum_class, name)
+def database_enum(enum_class: type[StrEnum], name: str, native_enum: bool = True) -> PortableEnum:
+    return PortableEnum(enum_class, name, native_enum=native_enum)
 
 
 class TimestampMixin:
@@ -210,8 +210,8 @@ class Ticket(UpdatedTimestampMixin, Base):
     planned_start_at: Mapped[datetime | None] = mapped_column(c("tickets", "planned_start_at"), DateTime(timezone=True))
     due_at: Mapped[datetime | None] = mapped_column(c("tickets", "due_at"), DateTime(timezone=True))
     priority: Mapped[int] = mapped_column(c("tickets", "priority"), Integer, default=3, nullable=False)
-    status: Mapped[TicketStatus] = mapped_column(c("tickets", "status"), database_enum(TicketStatus, "ticket_status"), default=TicketStatus.DRAFT, nullable=False)
-    assignment_mode: Mapped[AssignmentMode] = mapped_column(c("tickets", "assignment_mode"), database_enum(AssignmentMode, "assignment_mode"), default=AssignmentMode.MANUAL, nullable=False)
+    status: Mapped[TicketStatus] = mapped_column(c("tickets", "status"), database_enum(TicketStatus, "ticket_status", native_enum=False), default=TicketStatus.DRAFT, nullable=False)
+    assignment_mode: Mapped[AssignmentMode] = mapped_column(c("tickets", "assignment_mode"), database_enum(AssignmentMode, "assignment_mode", native_enum=False), default=AssignmentMode.MANUAL, nullable=False)
     assignee_id: Mapped[int | None] = mapped_column(c("tickets", "assignee_id"), ForeignKey(fk("users", "id"), ondelete="SET NULL"))
     progress_percent: Mapped[int] = mapped_column(c("tickets", "progress_percent"), Integer, default=0, nullable=False)
     completed_at: Mapped[datetime | None] = mapped_column(c("tickets", "completed_at"), DateTime(timezone=True))
@@ -247,8 +247,8 @@ class TicketStatusHistory(TimestampMixin, Base):
 
     id: Mapped[int] = mapped_column(c("ticket_status_history", "id"), BigInteger, Identity(always=True), primary_key=True)
     ticket_id: Mapped[int] = mapped_column(c("ticket_status_history", "ticket_id"), ForeignKey(fk("tickets", "id"), ondelete="CASCADE"), nullable=False)
-    from_status: Mapped[TicketStatus | None] = mapped_column(c("ticket_status_history", "from_status"), database_enum(TicketStatus, "ticket_history_from_status"))
-    to_status: Mapped[TicketStatus] = mapped_column(c("ticket_status_history", "to_status"), database_enum(TicketStatus, "ticket_history_to_status"), nullable=False)
+    from_status: Mapped[TicketStatus | None] = mapped_column(c("ticket_status_history", "from_status"), database_enum(TicketStatus, "ticket_history_from_status", native_enum=False))
+    to_status: Mapped[TicketStatus] = mapped_column(c("ticket_status_history", "to_status"), database_enum(TicketStatus, "ticket_history_to_status", native_enum=False), nullable=False)
     changed_by_id: Mapped[int | None] = mapped_column(c("ticket_status_history", "changed_by_id"), ForeignKey(fk("users", "id"), ondelete="SET NULL"))
     reason: Mapped[str | None] = mapped_column(c("ticket_status_history", "reason"), Text)
 

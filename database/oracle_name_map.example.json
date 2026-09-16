@@ -108,6 +108,60 @@
         "reviewed_at": "REVIEWED_AT", "source_sha256": "SOURCE_SHA256",
         "extraction_version": "EXTRACTION_VERSION", "imported_at": "IMPORTED_AT"
       }
+    },
+    "user_profiles": {
+      "name": "UPF",
+      "columns": {
+        "id": "ID", "user_id": "USER_ID", "profile_code": "PROFILE_CODE",
+        "weekly_capacity_days": "WEEKLY_CAPACITY_DAYS", "created_at": "CREATED_AT", "updated_at": "UPDATED_AT"
+      }
+    },
+    "skills": {
+      "name": "SKI",
+      "columns": {
+        "id": "ID", "code": "CODE", "name": "NAME", "created_at": "CREATED_AT"
+      }
+    },
+    "user_skills": {
+      "name": "USK",
+      "columns": {
+        "id": "ID", "user_id": "USER_ID", "skill_id": "SKILL_ID", "proficiency": "PROFICIENCY",
+        "created_at": "CREATED_AT"
+      }
+    },
+    "user_availability": {
+      "name": "UAV",
+      "columns": {
+        "id": "ID", "user_id": "USER_ID", "starts_at": "STARTS_AT", "ends_at": "ENDS_AT",
+        "capacity_days": "CAPACITY_DAYS", "created_at": "CREATED_AT"
+      }
+    },
+    "tickets": {
+      "name": "TCK",
+      "columns": {
+        "id": "ID", "offer_id": "OFFER_ID", "parent_id": "PARENT_ID", "generation_key": "GENERATION_KEY",
+        "work_type": "WORK_TYPE", "required_profile": "REQUIRED_PROFILE", "required_skills": "REQUIRED_SKILLS",
+        "title": "TITLE", "description": "DESCRIPTION", "estimated_person_days": "ESTIMATED_PERSON_DAYS",
+        "planned_start_at": "PLANNED_START_AT", "due_at": "DUE_AT", "priority": "PRIORITY",
+        "status": "STATUS", "assignment_mode": "ASSIGNMENT_MODE", "assignee_id": "ASSIGNEE_ID",
+        "progress_percent": "PROGRESS_PERCENT", "completed_at": "COMPLETED_AT",
+        "created_at": "CREATED_AT", "updated_at": "UPDATED_AT"
+      }
+    },
+    "ticket_assignments": {
+      "name": "TAS",
+      "columns": {
+        "id": "ID", "ticket_id": "TICKET_ID", "assignee_id": "ASSIGNEE_ID", "assigned_by_id": "ASSIGNED_BY_ID",
+        "mode": "ASSIGNMENT_MODE", "is_override": "IS_OVERRIDE", "reason": "REASON",
+        "assigned_at": "ASSIGNED_AT", "ended_at": "ENDED_AT"
+      }
+    },
+    "ticket_status_history": {
+      "name": "TSH",
+      "columns": {
+        "id": "ID", "ticket_id": "TICKET_ID", "from_status": "FROM_STATUS", "to_status": "TO_STATUS",
+        "changed_by_id": "CHANGED_BY_ID", "reason": "REASON", "created_at": "CREATED_AT"
+      }
     }
   }
 }

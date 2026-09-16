@@ -69,7 +69,11 @@ from offer_api.services.pipeline import (
 from offer_api.services.uploads import read_validated_pdf
 from offer_api.services.ticketing import assign_ticket, generate_ticket_hierarchy, group_effort_rows
 from offer_api.services.artifact_storage import ArtifactStorage
-from offer_api.services.document_processing import add_word_comments
+from offer_api.services.document_processing import (
+    add_word_comments,
+    client_document_policy_issues,
+    extract_docx_policy_text,
+)
 from offer_api.services.document_workflow import process_document
 from ai.telemetry import ModelTelemetry, collect_model_telemetry
 

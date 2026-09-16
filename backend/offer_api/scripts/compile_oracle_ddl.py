@@ -36,7 +36,12 @@ def compile_ddl(mapping_path: Path, require_three: bool = False) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Compile mapped Oracle DDL without connecting")
-    parser.add_argument("mapping", type=Path)
+    default_mapping = (
+        Path("database/oracle_name_map.json")
+        if Path("database/oracle_name_map.json").exists()
+        else Path("database/oracle_name_map.example.json")
+    )
+    parser.add_argument("mapping", type=Path, nargs="?", default=default_mapping, help="Path to mapping JSON")
     parser.add_argument("--require-three-character-tables", action="store_true")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
